@@ -1,63 +1,70 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JS Golden Company</title>
-<meta name="description" content="JS Golden Company — Advance Rooftop Waterproofing Specialist Engineers. ছাদের ওয়াটারপ্রুফিং, পেইন্টিং, স্পোর্টস কোর্ট ও বিল্ডিং ইঞ্জিনিয়ারিং।">
+<meta name="description" content="JS Golden Company — Advance Rooftop Waterproofing Specialist Engineers. Waterproofing, professional painting, sports courts and building engineering.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: confident, trustworthy contractor — bold uppercase English headings over warm Bangla copy
-   IDEA: a builder's site board — big claims, gold underline marks like a site marker
+/* VOICE: confident, trustworthy contractor — bold uppercase headings, plain friendly copy
+   IDEA: a builder's site board — big claims marked with a gold underline like a site marker
    PICTURE: real job photos (demo) framed with a gold rotating experience seal
-   COLOUR and TYPE: charcoal #15181d + JS gold #d9a31c on white/warm sand; Montserrat 800 + Hind Siliguri
-   LAYOUT: follows the client's sample — top bar, header, split hero, reasons, about, services, gallery, counters, reviews, process, contact, footer */
-:root{color-scheme:light;--ink:#15181d;--ink2:#2a2f37;--gold:#d9a31c;--gold2:#f6e7bf;--sand:#f7f3ea;--muted:#5e6672;--line:#e7e1d3;--white:#fff;--wa:#25d366}
+   COLOUR and TYPE: charcoal #15181d + JS gold #d9a31c on white/warm sand; Montserrat (EN) / Cairo (AR)
+   LAYOUT: follows the client's sample; English default, Arabic switch flips the whole page to RTL */
+:root{color-scheme:light;--ink:#15181d;--ink2:#2a2f37;--gold:#d9a31c;--gold2:#f6e7bf;--sand:#f7f3ea;--muted:#5e6672;--line:#e7e1d3;--wa:#25d366;--f:Montserrat,system-ui,sans-serif}
+html[lang=ar]{--f:Cairo,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--white);color:var(--ink);font:17px/1.65 "Hind Siliguri",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.7 var(--f);overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
 .band{padding:clamp(56px,7vw,100px) 0}
-.en{font-family:Montserrat,sans-serif}
-h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
-h2{font:800 clamp(28px,3.6vw,44px)/1.1 Montserrat,sans-serif;text-transform:uppercase}
-h2 small{display:block;font:700 clamp(20px,2.4vw,28px)/1.35 "Hind Siliguri";text-transform:none;margin-top:8px;color:var(--ink2)}
+h1,h2,h3{margin:0;line-height:1.12;text-wrap:balance}
+h2{font:800 clamp(28px,3.6vw,44px)/1.15 var(--f);text-transform:uppercase}
+html[lang=ar] h2,html[lang=ar] h1{text-transform:none;line-height:1.35}
 .mark{background:linear-gradient(transparent 82%,var(--gold) 82%,var(--gold) 94%,transparent 94%)}
-.tag{display:inline-flex;align-items:center;gap:8px;font:700 13px Montserrat;color:var(--ink2);margin-bottom:14px}
-.tag::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--gold)}
+.tag{display:inline-flex;align-items:center;gap:8px;font:700 13px var(--f);color:var(--ink2);margin-bottom:14px;text-transform:uppercase;letter-spacing:.04em}
+html[lang=ar] .tag{letter-spacing:0;font-size:14px}
+.tag::before{content:"";width:14px;height:14px;border-radius:3px;background:var(--gold);flex:none}
 .center{text-align:center}.center .tag{justify-content:center}
 .lead{color:var(--muted);max-width:640px}
 .center .lead{margin:14px auto 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;background:var(--gold);color:var(--ink);font:700 16px "Hind Siliguri";border:0;border-radius:4px;cursor:pointer;transition:transform .2s,background .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;background:var(--gold);color:var(--ink);font:700 15px var(--f);border:0;border-radius:4px;cursor:pointer;transition:transform .2s,background .2s;text-transform:uppercase;letter-spacing:.02em}
+html[lang=ar] .btn{text-transform:none;letter-spacing:0;font-size:16px}
 .btn:hover{transform:translateY(-2px);background:#e8b42b}
 .btn.dark{background:var(--ink);color:#fff}.btn.dark:hover{background:var(--ink2)}
 .btn.wa{background:var(--wa);color:#fff}
-.btn.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
-.btn svg{width:18px;height:18px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.arw{display:inline-block}html[dir=rtl] .arw{transform:scaleX(-1)}
+.demo{display:inline-block;font-size:12.5px;color:var(--muted);background:var(--sand);padding:2px 10px;border-radius:20px;font-weight:500}
+.ltr{direction:ltr;unicode-bidi:embed}
 
 /* top bar + header */
-.top{background:var(--ink);color:#d8d2c3;font-size:14px}
-.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-block:9px}
+.top{background:var(--ink);color:#d8d2c3;font-size:13.5px}
+.top .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding-block:8px}
 .top b{color:var(--gold)}
-@media(max-width:600px){.top .r span:first-child,.top .r span:last-child{display:none}}
-.top .r{display:flex;flex-wrap:wrap;gap:18px}
+.top .r{display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.lang{display:flex;border:1px solid #3a3f47;border-radius:30px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:4px 14px;font:700 13px Montserrat,Cairo,sans-serif;color:#d8d2c3;min-height:24px}
+.lang button.on{background:var(--gold);color:var(--ink)}
+.lang button:focus-visible{outline:2px solid var(--gold)}
+@media(max-width:600px){.top .hide-s{display:none}}
 header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:24px;min-height:76px}
 .logo{display:flex;align-items:center;gap:10px}
 .logo svg{width:46px;height:46px;flex:none}
 .logo b{font:800 20px/1 Montserrat;letter-spacing:.02em;display:block}
 .logo span{font:700 10px/1.4 Montserrat;color:var(--gold);letter-spacing:.12em}
-nav{margin-left:auto;display:flex;gap:26px}
-nav a{font-weight:600;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+nav{margin-inline-start:auto;display:flex;gap:26px}
+nav a{font-weight:600;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
-.menu{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;cursor:pointer}
-@media(max-width:980px){
-  nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 16px}
+.menu{display:none;margin-inline-start:auto;background:none;border:0;width:44px;height:44px;cursor:pointer}
+@media(max-width:1020px){
+  nav{display:none;position:absolute;inset-inline:0;top:100%;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:8px max(4vw,16px) 16px}
   nav.open{display:flex}nav a{padding:12px 0;border-bottom:1px solid var(--line)}
   .menu{display:block}header .hb{display:none}
 }
@@ -65,25 +72,27 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 /* hero */
 .hero{padding:clamp(40px,6vw,80px) 0 0}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:end}
-.hero h1{font:800 clamp(34px,5.4vw,66px)/1.04 Montserrat;text-transform:uppercase}
-.hero .bn{font:700 clamp(20px,2.4vw,28px)/1.4 "Hind Siliguri";margin:18px 0 0;color:var(--ink2)}
+.hero h1{font:800 clamp(34px,5.2vw,64px)/1.05 var(--f);text-transform:uppercase}
+html[lang=ar] .hero h1{font-size:clamp(32px,4.6vw,56px);line-height:1.3}
 .hero-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;margin:34px 0 clamp(40px,6vw,80px);align-items:center}
 .happy{background:var(--sand);padding:22px 26px;border-radius:6px}
-.faces{display:flex}.faces span{width:38px;height:38px;border-radius:50%;border:3px solid var(--sand);margin-right:-10px;background-size:cover;background-position:center}
+.faces{display:flex}.faces span{width:38px;height:38px;border-radius:50%;border:3px solid var(--sand);margin-inline-end:-10px;background-size:cover;background-position:center}
+.happy b,.count b,.seal .core,.price .amt{direction:ltr;unicode-bidi:isolate}
+html[dir=rtl] .happy b,html[dir=rtl] .count b,html[dir=rtl] .price .amt{text-align:right}
 .happy b{display:block;font:800 40px/1 Montserrat;margin:14px 0 6px}
-.happy small{font:700 12px Montserrat;letter-spacing:.04em}
+.happy small{font-weight:700;font-size:12.5px;text-transform:uppercase}
 .stars{color:var(--gold);letter-spacing:2px}
 .hero-photo{position:relative;align-self:stretch;min-height:440px}
 .hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:6px 6px 0 0}
-.seal{position:absolute;left:-54px;top:70px;width:118px;height:118px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.15);display:grid;place-items:center}
-.seal svg.ring{position:absolute;inset:0;animation:spin 18s linear infinite}
+.seal{position:absolute;inset-inline-start:-54px;top:70px;width:118px;height:118px;border-radius:50%;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.15);display:grid;place-items:center}
+.seal svg.ring{position:absolute;inset:0;direction:ltr;animation:spin 18s linear infinite}
 .seal .core{width:52px;height:52px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font:800 18px Montserrat}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.seal svg.ring{animation:none}html{scroll-behavior:auto}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-photo{min-height:340px;order:-1}.seal{left:16px;top:auto;bottom:16px}.hero-row{margin-bottom:0}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-photo{min-height:340px;order:-1}.seal{inset-inline-start:16px;top:auto;bottom:16px}.hero-row{margin-bottom:0}}
 @media(max-width:520px){.hero-row{grid-template-columns:1fr}}
 
-/* reasons */
+/* cards */
 .sand{background:var(--sand)}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
 .grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
@@ -95,25 +104,25 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .reason{display:grid;grid-template-columns:56px minmax(0,1fr);gap:18px}
 .ic{width:56px;height:56px;border-radius:6px;background:var(--ink);display:grid;place-items:center}
 .ic svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font:700 19px/1.35 "Hind Siliguri";margin-bottom:6px}
-.card h3 .en{display:block;font:700 12px Montserrat;color:#b98607;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
-.card p{margin:0;color:var(--muted);font-size:16px}
+.card h3{font:700 18px/1.4 var(--f);margin-bottom:8px;text-transform:uppercase}
+html[lang=ar] .card h3{text-transform:none;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
 
 /* about */
 .about-head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:36px;align-items:end}
 @media(max-width:900px){.about-head{grid-template-columns:1fr}}
 .about-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;margin-top:56px;align-items:start}
 @media(max-width:900px){.about-body{grid-template-columns:1fr}}
-.about-img{position:relative;padding:28px 0 0 28px}
-.about-img::before{content:"";position:absolute;left:0;top:0;width:70%;height:70%;background:var(--sand);border-radius:6px}
+.about-img{position:relative;padding-top:28px;padding-inline-start:28px}
+.about-img::before{content:"";position:absolute;inset-inline-start:0;top:0;width:70%;height:70%;background:var(--sand);border-radius:6px}
 .about-img img{position:relative;width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:6px}
-.play{position:absolute;right:-30px;top:50%;width:108px;height:108px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.15);border:0;cursor:pointer}
+.play{position:absolute;inset-inline-end:-30px;top:50%;width:108px;height:108px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.15);border:0;cursor:pointer}
 .play i{width:50px;height:50px;border-radius:50%;background:var(--gold);display:grid;place-items:center}
-@media(max-width:900px){.play{right:16px}}
+@media(max-width:900px){.play{inset-inline-end:16px}}
 .acc{border-bottom:1px solid var(--line)}
-.acc button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;width:100%;padding:18px 0;font:800 18px Montserrat;text-transform:uppercase;box-sizing:border-box}
-.acc button span{font:600 15px "Hind Siliguri";color:var(--muted);text-transform:none;margin:0 auto 0 12px}
-.acc button::after{content:"+";font-size:26px;color:var(--gold)}
+.acc button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;padding:18px 0;font:800 18px var(--f);text-transform:uppercase;box-sizing:border-box}
+html[lang=ar] .acc button{text-transform:none}
+.acc button::after{content:"+";font-size:26px;color:var(--gold);flex:none}
 .acc.open button{color:#b98607}.acc.open button::after{content:"–"}
 .acc .p{display:none;padding:0 0 22px;color:var(--muted)}
 .acc.open .p{display:block}
@@ -123,8 +132,8 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .svc{padding:0;overflow:hidden}
 .svc img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .svc .in{padding:24px 26px 28px;position:relative}
-.svc .ic{position:absolute;top:-28px;right:22px;border:4px solid #fff}
-.svc a.more{display:inline-block;margin-top:14px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--gold)}
+.svc .ic{position:absolute;top:-28px;inset-inline-end:22px;border:4px solid #fff}
+.svc a.more{display:inline-block;margin-top:14px;font-weight:700;border-bottom:2px solid var(--gold)}
 
 /* waterproofing */
 .wp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:start}
@@ -134,9 +143,10 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .ticks li{display:flex;gap:12px;align-items:center;font-weight:600}
 .ticks li::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--gold);display:grid;place-items:center;font:800 14px Montserrat}
 .price{background:var(--ink);color:#fff;border-radius:6px;padding:34px;position:relative;overflow:hidden}
-.price::after{content:"";position:absolute;right:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:30px solid rgba(217,163,28,.18)}
-.price .amt{font:800 46px/1 Montserrat;color:var(--gold);margin:14px 0 4px}
+.price::after{content:"";position:absolute;inset-inline-end:-60px;bottom:-60px;width:200px;height:200px;border-radius:50%;border:30px solid rgba(217,163,28,.18);pointer-events:none}
+.price .amt{font:800 44px/1 Montserrat;color:var(--gold);margin:14px 0 6px}
 .price p{color:#cfc8b8;font-size:15px}
+.price input{width:100%;font:16px var(--f);padding:12px 14px;border-radius:4px;border:0;margin:6px 0 10px}
 .wp-img{margin-top:24px;border-radius:6px;width:100%;aspect-ratio:16/9;object-fit:cover}
 
 /* gallery */
@@ -145,7 +155,7 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:#fff;cursor:pointer;font-size:20px}
 .arrows button:hover{background:var(--gold);border-color:var(--gold)}
 .filters{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.filters button{min-height:42px;padding:8px 18px;border-radius:30px;border:1px solid var(--line);background:#fff;font:600 15px "Hind Siliguri";cursor:pointer}
+.filters button{min-height:42px;padding:8px 18px;border-radius:30px;border:1px solid var(--line);background:#fff;font:600 14.5px var(--f);cursor:pointer}
 .filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:28px;padding-bottom:10px;scrollbar-width:thin}
 .proj{flex:0 0 min(360px,82vw);scroll-snap-align:start;position:relative;border-radius:6px;overflow:hidden}
@@ -153,7 +163,7 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .proj:hover img{transform:scale(1.05)}
 .proj .cap{position:absolute;inset:auto 0 0 0;padding:60px 20px 18px;background:linear-gradient(transparent,rgba(10,12,15,.88));color:#fff}
 .proj .cap small{color:var(--gold);font-weight:700}
-.proj .cap b{display:block;font-size:19px}
+.proj .cap b{display:block;font-size:18px}
 
 /* counters */
 .count{background:var(--gold)}
@@ -166,36 +176,36 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 .tes{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center;margin-top:48px}
 @media(max-width:900px){.tes{grid-template-columns:1fr}}
 .tes img{border-radius:6px;width:100%;aspect-ratio:1/1;object-fit:cover}
-.quote{font-size:clamp(18px,2vw,22px);line-height:1.7;margin:16px 0 22px}
-.who b{display:block;font-size:18px}.who span{color:var(--muted);font-size:15px}
-.tnav{display:flex;gap:10px;margin-top:24px}
-.demo{display:inline-block;font-size:13px;color:var(--muted);background:var(--sand);padding:2px 10px;border-radius:20px}
+.quote{font-size:clamp(18px,2vw,21px);line-height:1.7;margin:16px 0 22px}
+.who b{display:block;font-size:17px}.who span{color:var(--muted);font-size:14.5px}
+.tnav{margin-top:24px}
 
 /* process */
-.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:48px;counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:48px}
 @media(max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}}
 .step{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 22px;text-align:center;position:relative}
 .step .ic{margin:0 auto 16px}
-.step b{display:block;font-size:18px;margin-bottom:4px}
-.step p{margin:0;color:var(--muted);font-size:15px}
-.step em{position:absolute;top:12px;right:14px;font:800 13px Montserrat;color:#b98607;font-style:normal}
+.step b{display:block;font-size:17px;margin-bottom:4px}
+.step p{margin:0;color:var(--muted);font-size:14.5px}
+.step em{position:absolute;top:12px;inset-inline-end:14px;font:800 13px Montserrat;color:#b98607;font-style:normal}
 
 /* faq */
 .faq{max-width:860px;margin:40px auto 0}
-.faq .acc button{font:700 18px "Hind Siliguri";text-transform:none}
+.faq .acc button{font:700 17px var(--f);text-transform:none}
 
 /* contact */
-.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border-radius:6px;overflow:hidden;border:1px solid var(--line);margin-top:48px}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:6px;overflow:hidden;border:1px solid var(--line);margin-top:48px}
 @media(max-width:900px){.contact{grid-template-columns:1fr}}
 .map{position:relative;min-height:420px;background:#e9e4d6}
 .map svg{position:absolute;inset:0;width:100%;height:100%}
-.map .box{position:absolute;left:24px;bottom:24px;right:24px;max-width:340px;background:var(--ink);color:#fff;padding:24px;border-radius:6px}
+.map .box{position:absolute;inset-inline:24px;bottom:24px;max-width:340px;background:var(--ink);color:#fff;padding:24px;border-radius:6px}
 .map .box div{margin-bottom:10px}.map .box small{display:block;color:var(--gold);font-weight:600}
 .form{padding:clamp(24px,4vw,44px);background:#fff}
-.form h3{font:800 24px Montserrat;text-transform:uppercase;margin-bottom:20px}
-.form label{display:block;font-weight:600;font-size:15px;margin:0 0 6px}
-.form input,.form select,.form textarea{width:100%;font:16px "Hind Siliguri";padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--sand);margin-bottom:16px;color:var(--ink)}
+.form h3{font:800 24px var(--f);text-transform:uppercase;margin-bottom:20px}
+html[lang=ar] .form h3{text-transform:none}
+.form label{display:block;font-weight:600;font-size:14.5px;margin:0 0 6px}
+.form input,.form select,.form textarea{width:100%;font:16px var(--f);padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:var(--sand);margin-bottom:16px;color:var(--ink)}
 .form .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
 @media(max-width:520px){.form .two{grid-template-columns:1fr}}
 .ok{display:none;margin-top:14px;padding:12px 16px;background:#e8f7ec;border-radius:4px;color:#1b6b34;font-weight:600}
@@ -203,21 +213,21 @@ nav a:hover,nav a.on{color:#b98607;border-color:var(--gold)}
 /* cta + footer */
 .cta{background:var(--ink);color:#fff}
 .cta .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;padding-block:48px}
-.cta h2{color:#fff}.cta h2 small{color:var(--gold2)}
-footer{background:#0e1013;color:#bdb6a6;font-size:15px}
+.cta p{margin:6px 0 0;color:var(--gold2);font-size:18px}
+footer{background:#0e1013;color:#bdb6a6;font-size:14.5px}
 footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px;padding-block:64px 40px}
 @media(max-width:900px){footer .cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){footer .cols{grid-template-columns:1fr}}
-footer h4{font:700 14px Montserrat;color:#fff;letter-spacing:.06em;margin:0 0 16px}
+footer h4{font:700 14px var(--f);color:#fff;letter-spacing:.06em;margin:0 0 16px;text-transform:uppercase}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 footer a:hover{color:var(--gold)}
 footer .logo b{color:#fff}
 .soc{display:flex;gap:10px;margin-top:18px}
 .soc a{width:40px;height:40px;border-radius:50%;border:1px solid #3a3f47;display:grid;place-items:center;font:700 13px Montserrat;color:var(--gold)}
-.copy{border-top:1px solid #23272d;padding-block:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:14px}
+.copy{border-top:1px solid #23272d;padding-block:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:13.5px}
 
 /* floating */
-.float{position:fixed;right:18px;bottom:18px;z-index:60;display:grid;gap:12px}
+.float{position:fixed;inset-inline-end:18px;bottom:18px;z-index:60;display:grid;gap:12px}
 .float a{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
 .float a svg{width:28px;height:28px}
 .float .w{background:var(--wa)}.float .c{background:var(--gold)}
@@ -226,8 +236,15 @@ footer .logo b{color:#fff}
 <body>
 
 <div class="top"><div class="wrap">
-  <div><b>ফ্রি সাইট ভিজিট</b> — আজই বুক করুন · সারা বাংলাদেশে সার্ভিস</div>
-  <div class="r"><span>📍 কর্পোরেট অফিস: ঢাকা, বাংলাদেশ</span><span class="en">+966 50 806 3323</span><span class="en">jsgoldencompanay@gmail.com</span></div>
+  <div class="hide-s"><b data-t="topFree">Free site visit</b> — <span data-t="topBook">book yours today</span></div>
+  <div class="r">
+    <span class="ltr">+966 50 806 3323</span>
+    <span class="ltr hide-s">jsgoldencompanay@gmail.com</span>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en" class="on" aria-pressed="true">EN</button>
+      <button data-lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </div>
 </div></div>
 
 <header><div class="wrap">
@@ -236,259 +253,309 @@ footer .logo b{color:#fff}
     <div><b>JS GOLDEN</b><span>COMPANY · ENGINEERING</span></div>
   </a>
   <nav id="nav">
-    <a href="#home" class="on">হোম</a><a href="#about">আমাদের সম্পর্কে</a><a href="#services">সার্ভিস</a><a href="#waterproofing">ওয়াটারপ্রুফিং</a><a href="#projects">প্রজেক্ট</a><a href="#faq">FAQ</a><a href="#contact">যোগাযোগ</a>
+    <a href="#home" class="on" data-t="nHome">Home</a><a href="#about" data-t="nAbout">About Us</a><a href="#services" data-t="nServices">Services</a><a href="#waterproofing" data-t="nWp">Waterproofing</a><a href="#projects" data-t="nProjects">Projects</a><a href="#faq" data-t="nFaq">FAQ</a><a href="#contact" data-t="nContact">Contact</a>
   </nav>
-  <a class="btn hb" href="#contact">কোটেশন নিন</a>
-  <button class="menu" id="menu" aria-label="মেনু খুলুন" aria-expanded="false"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 6h16M4 12h16M4 18h16" stroke="#15181d" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <a class="btn hb" href="#contact" data-t="getQuote">Get a Quote</a>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M4 6h16M4 12h16M4 18h16" stroke="#15181d" stroke-width="2" stroke-linecap="round"/></svg></button>
 </div></header>
 
 <section class="hero" id="home"><div class="wrap">
   <div>
-    <div class="tag">ADVANCE ROOFTOP WATERPROOFING SPECIALIST</div>
-    <h1>Engineering Service <span class="mark">With Commitment</span>, Quality &amp; Integrity.</h1>
-    <p class="bn">বিশ্বস্ত প্রকৌশল ও নির্মাণ প্রতিষ্ঠান — ছাদের সুরক্ষা থেকে বহুতল ভবন পর্যন্ত।</p>
+    <div class="tag" data-t="heroTag">Advance Rooftop Waterproofing Specialists</div>
+    <h1 data-t="heroH" data-html>Engineering Service <span class="mark">With Commitment</span>, Quality &amp; Integrity.</h1>
     <div class="hero-row">
       <div class="happy">
         <div class="faces"><span style="background-image:url(img/worker.jpg)"></span><span style="background-image:url(img/hero-engineer.jpg)"></span><span style="background-image:url(img/team.jpg)"></span></div>
-        <b>৫০০+</b><small>সন্তুষ্ট গ্রাহক</small><div class="stars">★★★★★</div>
+        <b>500+</b><small data-t="happy">Happy customers</small><div class="stars">★★★★★</div>
       </div>
       <div>
-        <p class="lead" style="margin:0 0 18px">দেশের শীর্ষ মেগা প্রজেক্টে কাজ করা অভিজ্ঞ ইঞ্জিনিয়ারিং টিম — বহুতল ভবন, কমার্শিয়াল প্রজেক্ট আর ছাদের সুরক্ষায় আধুনিক বিদেশি প্রযুক্তি।</p>
-        <a class="btn" href="#contact">ফ্রি কনসালটেশন নিন →</a>
+        <p class="lead" style="margin:0 0 18px" data-t="heroP">An experienced engineering team from the country's top mega projects — delivering high-rise, commercial and rooftop protection work with modern international technology.</p>
+        <a class="btn" href="#contact"><span data-t="freeConsult">Get Free Consultation</span> <span class="arw">→</span></a>
       </div>
     </div>
   </div>
   <div class="hero-photo">
-    <img src="img/hero-engineer.jpg" alt="সাইটে কাজ করছেন একজন ইঞ্জিনিয়ার">
-    <div class="seal" aria-label="১০+ বছরের অভিজ্ঞতা">
-      <svg class="ring" viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text font-family="Montserrat" font-weight="700" font-size="11" letter-spacing="3" fill="#15181d"><textPath href="#c">10+ YEARS EXPERIENCED · TRUSTED ·</textPath></text></svg>
+    <img src="img/hero-engineer.jpg" alt="">
+    <div class="seal" aria-label="10+ years experienced">
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="c" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text font-family="Montserrat" font-weight="700" font-size="11" letter-spacing="3" fill="#15181d"><textPath href="#c">10+ YEARS EXPERIENCED · TRUSTED ·</textPath></text></svg>
       <div class="core">10+</div>
     </div>
   </div>
 </div></section>
 
 <section class="band sand"><div class="wrap">
-  <div class="center"><div class="tag">REASON TO CHOOSE US</div><h2>The <span class="mark">Engineering</span> Service You Can Rely On<small>যে কারণে গ্রাহকরা আমাদের ওপর ভরসা করেন</small></h2></div>
-  <div class="grid3">
-    <div class="card reason"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><div><h3><span class="en">Full Range of Services</span>এক জায়গায় সব সমাধান</h3><p>ওয়াটারপ্রুফিং, পেইন্টিং, স্পোর্টস কোর্ট আর বিল্ডিং — সব কাজ এক টিমে।</p></div></div>
-    <div class="card reason"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-3 5 3-1.5-8.5"/></svg></div><div><h3><span class="en">Skilled &amp; Experienced</span>অভিজ্ঞ ইঞ্জিনিয়ার টিম</h3><p>মেগা প্রজেক্টে কাজের অভিজ্ঞতা — সাধারণ মিস্ত্রি নয়, ইঞ্জিনিয়ারের তত্ত্বাবধান।</p></div></div>
-    <div class="card reason"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><div><h3><span class="en">Commitment to Quality</span>মান ও স্বচ্ছতার প্রতিশ্রুতি</h3><p>মানসম্মত প্রোডাক্ট, প্রতি স্কয়ার ফিট হিসেবে স্বচ্ছ দাম আর ওয়ারেন্টি।</p></div></div>
-  </div>
+  <div class="center"><div class="tag" data-t="rTag">Reason to choose us</div><h2 data-t="rH" data-html>The <span class="mark">Engineering</span> Service You Can Rely On</h2></div>
+  <div class="grid3" id="reasons"></div>
 </div></section>
 
 <section class="band" id="about"><div class="wrap">
   <div class="about-head">
-    <div><div class="tag">ABOUT JS GOLDEN COMPANY</div><h2>Delivering <span class="mark">Exceptional</span> Engineering, Always<small>আমাদের সম্পর্কে</small></h2></div>
-    <p class="lead" style="margin:0">JS Golden Company একটি বিশ্বস্ত প্রকৌশল ও নির্মাণ প্রতিষ্ঠান। প্রতিটি কাজ সময়মতো, নিখুঁতভাবে শেষ করাই আমাদের অঙ্গীকার।</p>
-    <a class="btn" href="#services">আরও জানুন →</a>
+    <div><div class="tag" data-t="aTag">About JS Golden Company</div><h2 data-t="aH" data-html>Delivering <span class="mark">Exceptional</span> Engineering, Always</h2></div>
+    <p class="lead" style="margin:0" data-t="aP">JS Golden Company is a trusted engineering and construction company. Finishing every job on time and with precision is our promise.</p>
+    <a class="btn" href="#services"><span data-t="readMore">Read More</span> <span class="arw">→</span></a>
   </div>
   <div class="about-body">
-    <div class="about-img"><img src="img/site.jpg" alt="নির্মাণ সাইটে আমাদের টিম"><button class="play" aria-label="ভিডিও দেখুন (ডেমো)"><i><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="#15181d"/></svg></i></button></div>
-    <div id="aboutAcc">
-      <div class="acc open"><button>Mission <span>লক্ষ্য</span></button><div class="p">আধুনিক প্রযুক্তি আর অভিজ্ঞ ইঞ্জিনিয়ারিং দিয়ে প্রতিটি ভবনকে আরও টেকসই, নিরাপদ ও সুন্দর করা। গ্রাহকের সন্তুষ্টিই আমাদের প্রধান লক্ষ্য — প্রতিটি কাজ নিখুঁতভাবে, সততার সাথে।
-        <div class="thumbs"><img src="img/roof.jpg" alt=""><img src="img/paint-roller.jpg" alt=""><img src="img/badminton.jpg" alt=""></div></div></div>
-      <div class="acc"><button>Vision <span>দৃষ্টিভঙ্গি</span></button><div class="p">বাংলাদেশের ছাদ সুরক্ষা ও নির্মাণ সেবায় সবচেয়ে বিশ্বস্ত নাম হয়ে ওঠা — দেশের প্রতিটি জেলায়।</div></div>
-      <div class="acc"><button>History <span>আমাদের পথচলা</span></button><div class="p">দেশের শীর্ষ মেগা প্রজেক্টে কাজ করা ইঞ্জিনিয়ারদের হাতে শুরু। আজ ঢাকা, গাজীপুর, নারায়ণগঞ্জ, সাভার, কুমিল্লাসহ সারা দেশে আমরা কাজ করছি। <span class="demo">ডেমো লেখা</span></div></div>
-    </div>
+    <div class="about-img"><img src="img/site.jpg" alt=""><button class="play" aria-label="Watch video (demo)"><i><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5v14l11-7z" fill="#15181d"/></svg></i></button></div>
+    <div id="aboutAcc"></div>
   </div>
 </div></section>
 
 <section class="band sand" id="services"><div class="wrap">
-  <div class="center"><div class="tag">OUR SERVICES</div><h2>Engineering Services You Can <span class="mark">Trust</span><small>আমাদের সার্ভিসসমূহ</small></h2></div>
+  <div class="center"><div class="tag" data-t="sTag">Our services</div><h2 data-t="sH" data-html>Engineering Services You Can <span class="mark">Trust</span></h2></div>
   <div class="grid4" id="svcGrid"></div>
 </div></section>
 
 <section class="band" id="waterproofing"><div class="wrap wp">
   <div>
-    <div class="tag">ROOFTOP WATERPROOFING &amp; HEAT-PROOFING</div>
-    <h2>No Brick-Bat, No Tiles — <span class="mark">Modern</span> Protection<small>জলছাদ বা টাইলসের বদলে আধুনিক বিদেশি প্রযুক্তি</small></h2>
-    <p class="lead">ছাদের ওয়াটারপ্রুফিং, ড্যাম্পপ্রুফিং আর হিট-প্রুফিং — একসাথে।</p>
+    <div class="tag" data-t="wTag">Rooftop waterproofing &amp; heat-proofing</div>
+    <h2 data-t="wH" data-html>No Brick-Bat, No Tiles — <span class="mark">Modern</span> Roof Protection</h2>
+    <p class="lead" data-t="wP">Waterproofing, damp-proofing and heat-proofing in one system, using modern imported technology instead of traditional brick-bat coba or tiles.</p>
     <ul class="ticks" id="ticks"></ul>
-    <img class="wp-img" src="img/roof.jpg" alt="ছাদে ওয়াটারপ্রুফিংয়ের কাজ">
+    <img class="wp-img" src="img/roof.jpg" alt="">
   </div>
   <div class="price">
-    <div class="tag" style="color:#cfc8b8">ESTIMATED COST</div>
-    <h3 style="font:700 26px 'Hind Siliguri'">আনুমানিক খরচ</h3>
-    <div class="amt">৳ ৪৫–৬৫</div><div style="font-weight:600">প্রতি স্কয়ার ফিট <span class="demo" style="background:#2a2f37;color:#cfc8b8">ডেমো দাম</span></div>
-    <p>প্রোডাক্ট ও লাগানোর খরচসহ। চূড়ান্ত দাম ছাদের অবস্থা দেখে ঠিক করা হয়।</p>
-    <label for="sqft" style="font-weight:600;font-size:15px">আপনার ছাদের মাপ (স্কয়ার ফিট)</label>
-    <input id="sqft" type="number" inputmode="numeric" min="0" value="1200" style="width:100%;font:16px 'Hind Siliguri';padding:12px 14px;border-radius:4px;border:0;margin:6px 0 10px">
-    <div style="font-weight:700;font-size:18px">আনুমানিক: <span id="est" style="color:var(--gold)"></span></div>
-    <a class="btn" style="width:100%;margin-top:20px;position:relative;z-index:1" href="#contact">ফ্রি সাইট ভিজিট বুক করুন</a>
+    <div class="tag" style="color:#cfc8b8" data-t="pTag">Estimated cost</div>
+    <div class="amt"><span data-t="cur">SAR</span> 25–40</div>
+    <div style="font-weight:600"><span data-t="perSqm">per square metre</span> <span class="demo" style="background:#2a2f37;color:#cfc8b8" data-t="demoPrice">demo price</span></div>
+    <p data-t="pP">Includes product and application. Final price is set after inspecting the roof.</p>
+    <label for="sqm" style="font-weight:600;font-size:14.5px" data-t="pLabel">Your roof area (m²)</label>
+    <input id="sqm" type="number" inputmode="numeric" min="0" value="150">
+    <div style="font-weight:700;font-size:18px"><span data-t="approx">Approx.</span> <span id="est" class="ltr" style="color:var(--gold)"></span></div>
+    <a class="btn" style="width:100%;margin-top:20px;position:relative;z-index:1" href="#contact" data-t="bookVisit">Book a Free Site Visit</a>
   </div>
 </div></section>
 
 <section class="band sand" id="projects"><div class="wrap">
   <div class="gal-head">
-    <div><div class="tag">OUR WORKS</div><h2>Excellence in <span class="mark">Every Project</span><small>আমাদের কাজ ও প্রজেক্ট</small></h2></div>
-    <div class="arrows"><button id="prev" aria-label="আগের প্রজেক্ট">←</button><button id="next" aria-label="পরের প্রজেক্ট">→</button></div>
+    <div><div class="tag" data-t="gTag">Our works</div><h2 data-t="gH" data-html>Excellence in <span class="mark">Every Project</span></h2></div>
+    <div class="arrows"><button id="prev" aria-label="Previous"><span class="arw">←</span></button><button id="next" aria-label="Next"><span class="arw">→</span></button></div>
   </div>
   <div class="filters" id="filters"></div>
   <div class="track" id="track"></div>
-  <p style="margin:14px 0 0"><span class="demo">ছবি ও প্রজেক্টের নাম ডেমো — আসল কাজের ছবি দিয়ে বদলানো হবে</span></p>
+  <p style="margin:14px 0 0"><span class="demo" data-t="demoGal">Demo photos and project names — to be replaced with real work</span></p>
 </div></section>
 
 <section class="count"><div class="wrap">
-  <div><b>৫০০+</b><span>সম্পন্ন প্রজেক্ট</span></div>
-  <div><b>১০+</b><span>বছরের অভিজ্ঞতা</span></div>
-  <div><b>৪০+</b><span>দক্ষ ইঞ্জিনিয়ার ও কর্মী</span></div>
-  <div><b>৬৪</b><span>জেলায় সার্ভিস</span></div>
+  <div><b>500+</b><span data-t="c1">Projects completed</span></div>
+  <div><b>10+</b><span data-t="c2">Years of experience</span></div>
+  <div><b>40+</b><span data-t="c3">Engineers &amp; technicians</span></div>
+  <div><b>24/7</b><span data-t="c4">WhatsApp support</span></div>
 </div></section>
 
 <section class="band"><div class="wrap">
-  <div class="center"><div class="tag">CUSTOMER REVIEWS</div><h2>Customer Reviews &amp; <span class="mark">Testimonials</span><small>গ্রাহকের মতামত</small></h2></div>
+  <div class="center"><div class="tag" data-t="tTag">Customer reviews</div><h2 data-t="tH" data-html>Customer Reviews &amp; <span class="mark">Testimonials</span></h2></div>
   <div class="tes">
     <img id="tImg" src="img/house.jpg" alt="">
     <div>
       <div class="stars" style="font-size:22px">★★★★★</div>
       <p class="quote" id="tQ"></p>
       <div class="who"><b id="tN"></b><span id="tR"></span></div>
-      <div class="tnav arrows"><button id="tp" aria-label="আগের রিভিউ">←</button><button id="tn" aria-label="পরের রিভিউ">→</button></div>
-      <p style="margin:16px 0 0"><span class="demo">নমুনা রিভিউ — আসল গ্রাহকের মতামত দিয়ে বদলাতে হবে</span></p>
+      <div class="tnav arrows"><button id="tp" aria-label="Previous review"><span class="arw">←</span></button><button id="tn" aria-label="Next review"><span class="arw">→</span></button></div>
+      <p style="margin:16px 0 0"><span class="demo" data-t="demoRev">Sample reviews — to be replaced with real customer feedback</span></p>
     </div>
   </div>
 </div></section>
 
 <section class="band sand"><div class="wrap">
-  <div class="center"><div class="tag">HOW WE WORK</div><h2>Our Working <span class="mark">Process</span><small>৫টি সহজ ধাপে কাজ</small></h2></div>
+  <div class="center"><div class="tag" data-t="prTag">How we work</div><h2 data-t="prH" data-html>Our Working <span class="mark">Process</span></h2></div>
   <div class="steps" id="steps"></div>
 </div></section>
 
 <section class="band" id="faq"><div class="wrap">
-  <div class="center"><div class="tag">FAQ</div><h2>Frequently Asked <span class="mark">Questions</span><small>সাধারণ প্রশ্নোত্তর</small></h2></div>
+  <div class="center"><div class="tag">FAQ</div><h2 data-t="fH" data-html>Frequently Asked <span class="mark">Questions</span></h2></div>
   <div class="faq" id="faqList"></div>
 </div></section>
 
 <section class="band sand" id="contact"><div class="wrap">
-  <div class="center"><div class="tag">CONTACT US</div><h2>Have Questions? Get In Touch For <span class="mark">Expert</span> Advice<small>যোগাযোগ করুন — কনসালটেশন সম্পূর্ণ ফ্রি</small></h2></div>
+  <div class="center"><div class="tag" data-t="ctTag">Contact us</div><h2 data-t="ctH" data-html>Have Questions? Get In Touch For <span class="mark">Expert</span> Advice</h2></div>
   <div class="contact">
     <div class="map">
       <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <rect width="600" height="420" fill="#ebe6d8"/>
         <g stroke="#fff" stroke-width="14" fill="none"><path d="M-10 120 620 90"/><path d="M-10 300 620 340"/><path d="M160 -10 200 430"/><path d="M420 -10 380 430"/></g>
         <g stroke="#fff" stroke-width="6" fill="none"><path d="M-10 210 620 200"/><path d="M290 -10 300 430"/><path d="M60 -10 520 430"/></g>
-        <path d="M0 380 Q150 350 300 390 T600 370 V420 H0Z" fill="#cfe0e6"/>
         <g transform="translate(300 175)"><path d="M0 0c-14-18-22-30-22-42a22 22 0 0 1 44 0c0 12-8 24-22 42z" fill="#d9a31c" stroke="#15181d" stroke-width="2"/><circle cy="-42" r="8" fill="#15181d"/></g>
       </svg>
       <div class="box">
-        <div><small>হটলাইন / WhatsApp</small><span class="en">+966 50 806 3323</span></div>
-        <div><small>ইমেইল</small><span class="en" style="overflow-wrap:anywhere">jsgoldencompanay@gmail.com</span></div>
-        <div><small>কর্পোরেট অফিস</small>ঢাকা, বাংলাদেশ <span class="demo" style="background:#2a2f37;color:#cfc8b8">ডেমো ঠিকানা</span></div>
-        <div style="margin:0"><small>অফিস সময়</small>শনি – বৃহস্পতি, সকাল ৯টা – সন্ধ্যা ৭টা</div>
-        <a href="https://maps.google.com/?q=Dhaka" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;color:var(--gold);font-weight:700">Google Map-এ দেখুন →</a>
+        <div><small data-t="lHot">Hotline / WhatsApp</small><span class="ltr">+966 50 806 3323</span></div>
+        <div><small data-t="lMail">Email</small><span class="ltr" style="overflow-wrap:anywhere">jsgoldencompanay@gmail.com</span></div>
+        <div><small data-t="lOffice">Corporate office</small><span data-t="office">Office address</span> <span class="demo" style="background:#2a2f37;color:#cfc8b8" data-t="demo">demo</span></div>
+        <div style="margin:0"><small data-t="lHours">Office hours</small><span data-t="hours">Sat – Thu, 9:00 AM – 7:00 PM</span></div>
+        <a href="https://maps.google.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:12px;color:var(--gold);font-weight:700"><span data-t="mapLink">View on Google Maps</span> <span class="arw">→</span></a>
       </div>
     </div>
     <form class="form" id="form">
-      <h3>Request a Free Quote</h3>
+      <h3 data-t="fmH">Request a Free Quote</h3>
       <div class="two">
-        <div><label for="n">আপনার নাম</label><input id="n" required placeholder="যেমন: রহিম উদ্দিন"></div>
-        <div><label for="p">মোবাইল নম্বর</label><input id="p" required type="tel" placeholder="01XXXXXXXXX"></div>
+        <div><label for="n" data-t="fmName">Your name</label><input id="n" required></div>
+        <div><label for="p" data-t="fmPhone">Mobile number</label><input id="p" required type="tel" class="ltr" placeholder="+966 5X XXX XXXX"></div>
       </div>
-      <label for="s">সার্ভিস নির্বাচন করুন</label>
-      <select id="s"><option>ছাদের ওয়াটারপ্রুফিং ও হিট-প্রুফিং</option><option>প্রফেশনাল পেইন্টিং</option><option>স্পোর্টস কোর্ট নির্মাণ</option><option>বিল্ডিং ও কমার্শিয়াল প্রজেক্ট</option></select>
+      <label for="s" data-t="fmSvc">Select a service</label>
+      <select id="s"></select>
       <div class="two">
-        <div><label for="a">এলাকা</label><input id="a" placeholder="যেমন: মিরপুর, ঢাকা"></div>
-        <div><label for="z">আনুমানিক মাপ (স্কয়ার ফিট)</label><input id="z" type="number" placeholder="১২০০"></div>
+        <div><label for="a" data-t="fmArea">City / area</label><input id="a"></div>
+        <div><label for="z" data-t="fmSize">Approx. area (m²)</label><input id="z" type="number"></div>
       </div>
-      <label for="m">বিস্তারিত (ঐচ্ছিক)</label>
-      <textarea id="m" rows="3" placeholder="ছাদে কোথায় সমস্যা, কবে কাজ করাতে চান…"></textarea>
-      <button class="btn dark" style="width:100%" type="submit">অনুরোধ পাঠান</button>
-      <div class="ok" id="ok">ধন্যবাদ! এটি ডেমো ফর্ম — ব্যাকএন্ড যুক্ত হলে অনুরোধ সরাসরি আমাদের কাছে পৌঁছাবে। এখনই কথা বলতে WhatsApp করুন।</div>
+      <label for="m" data-t="fmMsg">Details (optional)</label>
+      <textarea id="m" rows="3"></textarea>
+      <button class="btn dark" style="width:100%" type="submit" data-t="fmSend">Send Request</button>
+      <div class="ok" id="ok" data-t="fmOk">Thank you! This is a demo form — once the backend is connected your request will reach us directly. For now, please message us on WhatsApp.</div>
     </form>
   </div>
 </div></section>
 
 <section class="cta"><div class="wrap">
-  <h2>Roof Leaking? Room Too Hot?<small>আজই ফ্রি সাইট ভিজিট বুক করুন</small></h2>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:+966508063323">কল করুন</a><a class="btn wa" href="https://wa.me/966508063323" target="_blank" rel="noopener">WhatsApp করুন</a></div>
+  <div><h2 data-t="ctaH">Roof Leaking? Rooms Too Hot?</h2><p data-t="ctaP">Book your free site visit today.</p></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="tel:+966508063323" data-t="callNow">Call Now</a><a class="btn wa" href="https://wa.me/966508063323" target="_blank" rel="noopener">WhatsApp</a></div>
 </div></section>
 
 <footer><div class="wrap">
   <div class="cols">
     <div>
       <a class="logo" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="8" fill="#d9a31c"/><path d="M8 30 24 14l16 16" fill="none" stroke="#15181d" stroke-width="3.2" stroke-linejoin="round"/><text x="24" y="40" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="13" fill="#15181d">JS</text></svg><div><b>JS GOLDEN</b><span>COMPANY · ENGINEERING</span></div></a>
-      <p style="margin:16px 0 0">With Commitment, Quality, Integrity. Advance Rooftop Waterproofing Specialist Engineers — সারা বাংলাদেশে সার্ভিস।</p>
+      <p style="margin:16px 0 0" data-t="ftP">With Commitment, Quality, Integrity. Advance Rooftop Waterproofing Specialist Engineers.</p>
       <div class="soc"><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="YouTube">▶</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="LinkedIn">in</a></div>
     </div>
-    <div><h4>QUICK LINKS</h4><ul><li><a href="#about">আমাদের সম্পর্কে</a></li><li><a href="#projects">প্রজেক্ট</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">যোগাযোগ</a></li></ul></div>
-    <div><h4>SERVICES</h4><ul><li><a href="#waterproofing">ছাদের ওয়াটারপ্রুফিং</a></li><li><a href="#services">প্রফেশনাল পেইন্টিং</a></li><li><a href="#services">স্পোর্টস কোর্ট</a></li><li><a href="#services">বিল্ডিং ও কমার্শিয়াল</a></li></ul></div>
-    <div><h4>CONTACT</h4><ul><li class="en">+966 50 806 3323</li><li class="en" style="overflow-wrap:anywhere">jsgoldencompanay@gmail.com</li><li>ঢাকা, বাংলাদেশ</li><li>শনি – বৃহস্পতি, ৯টা – ৭টা</li></ul></div>
+    <div><h4 data-t="ftLinks">Quick links</h4><ul><li><a href="#about" data-t="nAbout">About Us</a></li><li><a href="#projects" data-t="nProjects">Projects</a></li><li><a href="#faq" data-t="nFaq">FAQ</a></li><li><a href="#contact" data-t="nContact">Contact</a></li></ul></div>
+    <div><h4 data-t="nServices">Services</h4><ul id="ftSvc"></ul></div>
+    <div><h4 data-t="nContact">Contact</h4><ul><li class="ltr">+966 50 806 3323</li><li class="ltr" style="overflow-wrap:anywhere">jsgoldencompanay@gmail.com</li><li data-t="hours">Sat – Thu, 9:00 AM – 7:00 PM</li></ul></div>
   </div>
-  <div class="copy"><span>© ২০২৬ JS Golden Company. সর্বস্বত্ব সংরক্ষিত।</span><span>কাজের এলাকা: ঢাকা · গাজীপুর · নারায়ণগঞ্জ · সাভার · কুমিল্লা · সারা বাংলাদেশ</span></div>
+  <div class="copy"><span>© 2026 JS Golden Company. <span data-t="rights">All rights reserved.</span></span><span>Commitment · Quality · Integrity</span></div>
 </div></footer>
 
 <div class="float">
   <a class="w" href="https://wa.me/966508063323" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.6L3 21z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1.1-1.6-2.1-1.1-1 .8a4.4 4.4 0 0 1-2-2l.8-1-1.1-2.1L9 8.8z" fill="#fff"/></svg></a>
-  <a class="c" href="tel:+966508063323" aria-label="কল করুন"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" stroke="#15181d" stroke-width="2" stroke-linejoin="round"/></svg></a>
+  <a class="c" href="tel:+966508063323" aria-label="Call"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" stroke="#15181d" stroke-width="2" stroke-linejoin="round"/></svg></a>
 </div>
 
 <script>
 {
 const $=s=>document.querySelector(s);
-const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic={
  roof:'<path d="M3 12 12 4l9 8M5 10v10h14V10"/><path d="M9 20v-5h6v5"/>',
  paint:'<rect x="3" y="3" width="14" height="6" rx="1"/><path d="M17 6h3v5h-8v3M11 14h2v7h-2z"/>',
  court:'<rect x="3" y="5" width="18" height="14" rx="1"/><path d="M12 5v14M3 12h18"/><circle cx="12" cy="12" r="2.5"/>',
  build:'<path d="M4 21V5l8-2v18M12 8h8v13M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2M2 21h20"/>',
+ badge:'<circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-3 5 3-1.5-8.5"/>',
+ shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
  call:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
  visit:'<path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
  quote:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
- work:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>',
- hand:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>'
+ work:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>'
 };
 const svg=k=>`<svg viewBox="0 0 24 24">${ic[k]}</svg>`;
 
-const services=[
- ['roof','img/roof.jpg','Rooftop Waterproofing','ছাদের ওয়াটারপ্রুফিং ও হিট-প্রুফিং','জলছাদ বা টাইলস ছাড়াই শতভাগ পানিরোধী, তাপরোধী ও দীর্ঘস্থায়ী ছাদ।','#waterproofing'],
- ['paint','img/paint-roller.jpg','Paint Engineers','প্রফেশনাল পেইন্টিং','সাধারণ রংমিস্ত্রি নয় — অভিজ্ঞ ইঞ্জিনিয়ারদের তত্ত্বাবধানে নতুন বাড়ি ও কমার্শিয়াল ভবনে রং।','#contact'],
- ['court','img/badminton.jpg','Sports Court','স্পোর্টস কোর্ট নির্মাণ','আন্তর্জাতিক মাপে ব্যাডমিন্টন, বাস্কেটবল ও মাল্টি-স্পোর্টস কোর্ট — ফ্লোরিং ও শেডসহ।','#contact'],
- ['build','img/highrise.jpg','Building & Commercial','বিল্ডিং ও কমার্শিয়াল প্রজেক্ট','বহুতল ভবন আর কমার্শিয়াল প্রজেক্টের ইঞ্জিনিয়ারিং ও নির্মাণ সলিউশন।','#contact']];
-$('#svcGrid').innerHTML=services.map(([k,img,en,t,d,h])=>`<div class="card svc"><img src="${img}" alt="${t}" loading="lazy"><div class="in"><div class="ic">${svg(k)}</div><h3><span class="en">${en}</span>${t}</h3><p>${d}</p><a class="more" href="${h}">বিস্তারিত দেখুন →</a></div></div>`).join('');
+const T={
+en:{
+ topFree:'Free site visit',topBook:'book yours today',
+ nHome:'Home',nAbout:'About Us',nServices:'Services',nWp:'Waterproofing',nProjects:'Projects',nFaq:'FAQ',nContact:'Contact',getQuote:'Get a Quote',
+ heroTag:'Advance Rooftop Waterproofing Specialists',
+ heroH:'Engineering Service <span class="mark">With Commitment</span>, Quality &amp; Integrity.',
+ happy:'Happy customers',
+ heroP:"An experienced engineering team from the country's top mega projects — delivering high-rise, commercial and rooftop protection work with modern international technology.",
+ freeConsult:'Get Free Consultation',
+ rTag:'Reason to choose us',rH:'The <span class="mark">Engineering</span> Service You Can Rely On',
+ aTag:'About JS Golden Company',aH:'Delivering <span class="mark">Exceptional</span> Engineering, Always',
+ aP:'JS Golden Company is a trusted engineering and construction company. Finishing every job on time and with precision is our promise.',readMore:'Read More',
+ sTag:'Our services',sH:'Engineering Services You Can <span class="mark">Trust</span>',details:'View Details',
+ wTag:'Rooftop waterproofing & heat-proofing',wH:'No Brick-Bat, No Tiles — <span class="mark">Modern</span> Roof Protection',
+ wP:'Waterproofing, damp-proofing and heat-proofing in one system, using modern imported technology instead of traditional brick-bat coba or tiles.',
+ pTag:'Estimated cost',cur:'SAR',perSqm:'per square metre',demoPrice:'demo price',pP:'Includes product and application. Final price is set after inspecting the roof.',pLabel:'Your roof area (m²)',approx:'Approx.',bookVisit:'Book a Free Site Visit',
+ gTag:'Our works',gH:'Excellence in <span class="mark">Every Project</span>',demoGal:'Demo photos and project names — to be replaced with real work',
+ c1:'Projects completed',c2:'Years of experience',c3:'Engineers & technicians',c4:'WhatsApp support',
+ tTag:'Customer reviews',tH:'Customer Reviews &amp; <span class="mark">Testimonials</span>',demoRev:'Sample reviews — to be replaced with real customer feedback',
+ prTag:'How we work',prH:'Our Working <span class="mark">Process</span>',fH:'Frequently Asked <span class="mark">Questions</span>',
+ ctTag:'Contact us',ctH:'Have Questions? Get In Touch For <span class="mark">Expert</span> Advice',
+ lHot:'Hotline / WhatsApp',lMail:'Email',lOffice:'Corporate office',office:'Office address',demo:'demo',lHours:'Office hours',hours:'Sat – Thu, 9:00 AM – 7:00 PM',mapLink:'View on Google Maps',
+ fmH:'Request a Free Quote',fmName:'Your name',fmPhone:'Mobile number',fmSvc:'Select a service',fmArea:'City / area',fmSize:'Approx. area (m²)',fmMsg:'Details (optional)',fmSend:'Send Request',
+ fmOk:'Thank you! This is a demo form — once the backend is connected your request will reach us directly. For now, please message us on WhatsApp.',
+ ctaH:'Roof Leaking? Rooms Too Hot?',ctaP:'Book your free site visit today.',callNow:'Call Now',
+ ftP:'With Commitment, Quality, Integrity. Advance Rooftop Waterproofing Specialist Engineers.',ftLinks:'Quick links',rights:'All rights reserved.',all:'All',
+ reasons:[['build','Full Range of Services','Waterproofing, painting, sports courts and building works — all from one team.'],['badge','Skilled & Experienced','Mega-project experience, with every job supervised by qualified engineers.'],['shield','Commitment to Quality','Quality products, transparent per-square-metre pricing and a written warranty.']],
+ about:[['Mission','To make every building more durable, safe and beautiful with modern technology and experienced engineering — honest work, finished to perfection.'],['Vision','To become the most trusted name in rooftop protection and construction services.'],['History','Founded by engineers who worked on the country\'s top mega projects, the company has grown into a full engineering service team. (demo text)']],
+ services:[['roof','img/roof.jpg','Rooftop Waterproofing & Heat-Proofing','100% leak-proof, heat-reflective and long-lasting roofs — without brick-bat or tiles.','#waterproofing'],['paint','img/paint-roller.jpg','Professional Painting','Not ordinary painters — interior and exterior painting supervised by experienced paint engineers.','#contact'],['court','img/badminton.jpg','Sports Court Construction','International-standard badminton, basketball and multi-sport courts, with flooring and shades.','#contact'],['build','img/highrise.jpg','Building & Commercial Projects','Engineering and construction solutions for high-rise and commercial projects.','#contact']],
+ ticks:['100% leak-proof roof','Cooler in summer, warmer in winter','Lower cost','Lasts several times longer','Completely healthy & safe','No brick-bat or tiles needed','Adds no extra weight to the roof','Clean, attractive finish'],
+ cats:['All','Waterproofing','Painting','Sports Courts','Building'],
+ projects:[['wp','img/roof.jpg','Waterproofing','6-storey residential building','Riyadh'],['bd','img/site.jpg','Building','12-storey commercial tower','Jeddah'],['pt','img/interior.jpg','Painting','Villa interior painting','Dammam'],['sp','img/badminton.jpg','Sports Court','Indoor badminton court','Riyadh'],['pt','img/room.jpg','Painting','Office renovation','Khobar'],['sp','img/basketball.jpg','Sports Court','Basketball court with shade','Jeddah'],['bd','img/team.jpg','Building','Foundation & structure works','Makkah'],['wp','img/house.jpg','Waterproofing','Modern villa roof heat-proofing','Riyadh']],
+ reviews:[['img/house.jpg','Every rainy season water leaked through our roof. After JS Golden waterproofed it, not a single drop — and the top-floor rooms are much cooler now.','Mohammed Al-Harbi','Villa owner · Riyadh'],['img/interior.jpg','An engineer inspected the site himself and gave a clear per-square-metre quote. The painting was finished on time and very neatly.','Sara Al-Qahtani','Apartment owner · Jeddah'],['img/badminton.jpg','They built our club\'s indoor badminton court to international standards. The flooring and lighting are excellent.','Faisal Al-Dosari','Sports club · Dammam']],
+ steps:[['call','Free Consultation','Call or WhatsApp us'],['visit','Site Visit','An engineer inspects your site'],['quote','Quotation','Clear per-square-metre pricing'],['work','Work Completed','Our skilled team gets it done'],['shield','Handover & Support','Handover and after-sales support']],
+ faqs:[['How long does roof waterproofing take?','It depends on the roof size and condition. A typical 100–200 m² roof takes 3–5 days. We confirm the exact time after the site visit.'],['How is the cost calculated?','Per square metre, including product and application. The final price is set after inspecting the roof.'],['Is the site visit free?','Yes — consultation and site visits are completely free.'],['Do I need to remove the old brick-bat or tiles?','No. Our system needs no brick-bat or tiles and adds no extra weight to the roof.'],['Do you give a warranty?','Yes, a warranty is provided based on the work and product. The period is written in your quotation.'],['Which areas do you cover?','Contact us on WhatsApp with your location and we will confirm coverage.']]
+},
+ar:{
+ topFree:'زيارة موقع مجانية',topBook:'احجز اليوم',
+ nHome:'الرئيسية',nAbout:'من نحن',nServices:'خدماتنا',nWp:'العزل المائي',nProjects:'مشاريعنا',nFaq:'الأسئلة الشائعة',nContact:'اتصل بنا',getQuote:'اطلب عرض سعر',
+ heroTag:'متخصصون في العزل المائي المتقدم للأسطح',
+ heroH:'خدمات هندسية <span class="mark">بالتزام</span> وجودة ونزاهة.',
+ happy:'عميل سعيد',
+ heroP:'فريق هندسي ذو خبرة من كبرى المشاريع العملاقة — ننفذ أعمال الأبراج والمشاريع التجارية وحماية الأسطح بأحدث التقنيات العالمية.',
+ freeConsult:'احصل على استشارة مجانية',
+ rTag:'لماذا تختارنا',rH:'الخدمة <span class="mark">الهندسية</span> التي يمكنك الاعتماد عليها',
+ aTag:'عن شركة JS Golden',aH:'نقدم أعمالاً هندسية <span class="mark">استثنائية</span> دائماً',
+ aP:'شركة JS Golden شركة هندسة ومقاولات موثوقة. وعدنا أن ننجز كل عمل في وقته وبدقة عالية.',readMore:'اقرأ المزيد',
+ sTag:'خدماتنا',sH:'خدمات هندسية <span class="mark">موثوقة</span>',details:'عرض التفاصيل',
+ wTag:'العزل المائي والحراري للأسطح',wH:'بدون طبقات تقليدية أو بلاط — <span class="mark">حماية حديثة</span> للسطح',
+ wP:'عزل مائي وعزل للرطوبة وعزل حراري في نظام واحد، بتقنيات حديثة مستوردة بدلاً من الطبقات التقليدية أو البلاط.',
+ pTag:'التكلفة التقديرية',cur:'ر.س',perSqm:'لكل متر مربع',demoPrice:'سعر تجريبي',pP:'يشمل المواد والتركيب. يُحدد السعر النهائي بعد معاينة السطح.',pLabel:'مساحة سطحك (م²)',approx:'تقريباً:',bookVisit:'احجز زيارة موقع مجانية',
+ gTag:'أعمالنا',gH:'التميز في <span class="mark">كل مشروع</span>',demoGal:'صور وأسماء مشاريع تجريبية — سيتم استبدالها بأعمال حقيقية',
+ c1:'مشروع منجز',c2:'سنوات من الخبرة',c3:'مهندس وفني',c4:'دعم عبر واتساب',
+ tTag:'آراء العملاء',tH:'آراء <span class="mark">عملائنا</span>',demoRev:'آراء تجريبية — سيتم استبدالها بآراء عملاء حقيقيين',
+ prTag:'كيف نعمل',prH:'مراحل <span class="mark">العمل</span>',fH:'الأسئلة <span class="mark">الشائعة</span>',
+ ctTag:'اتصل بنا',ctH:'لديك سؤال؟ تواصل معنا للحصول على <span class="mark">استشارة خبير</span>',
+ lHot:'الخط الساخن / واتساب',lMail:'البريد الإلكتروني',lOffice:'المكتب الرئيسي',office:'عنوان المكتب',demo:'تجريبي',lHours:'ساعات العمل',hours:'السبت – الخميس، 9 صباحاً – 7 مساءً',mapLink:'عرض على خرائط Google',
+ fmH:'اطلب عرض سعر مجاني',fmName:'الاسم',fmPhone:'رقم الجوال',fmSvc:'اختر الخدمة',fmArea:'المدينة / الحي',fmSize:'المساحة التقريبية (م²)',fmMsg:'التفاصيل (اختياري)',fmSend:'إرسال الطلب',
+ fmOk:'شكراً لك! هذا نموذج تجريبي — بعد ربط النظام سيصلنا طلبك مباشرة. حالياً، يرجى مراسلتنا عبر واتساب.',
+ ctaH:'هل يتسرب الماء من السطح؟ هل الغرف حارة؟',ctaP:'احجز زيارة الموقع المجانية اليوم.',callNow:'اتصل الآن',
+ ftP:'بالتزام وجودة ونزاهة. مهندسون متخصصون في العزل المائي المتقدم للأسطح.',ftLinks:'روابط سريعة',rights:'جميع الحقوق محفوظة.',all:'الكل',
+ reasons:[['build','خدمات متكاملة','العزل المائي والدهانات والملاعب الرياضية وأعمال البناء — كلها من فريق واحد.'],['badge','خبرة ومهارة','خبرة في المشاريع العملاقة، وكل عمل تحت إشراف مهندسين مؤهلين.'],['shield','التزام بالجودة','مواد عالية الجودة، أسعار واضحة لكل متر مربع، وضمان مكتوب.']],
+ about:[['رسالتنا','أن نجعل كل مبنى أكثر متانة وأماناً وجمالاً بالتقنيات الحديثة والهندسة المتمرسة — عمل صادق ومتقن.'],['رؤيتنا','أن نكون الاسم الأكثر ثقة في حماية الأسطح وخدمات البناء.'],['قصتنا','أسسها مهندسون عملوا في كبرى المشاريع العملاقة، وأصبحت اليوم فريق خدمات هندسية متكامل. (نص تجريبي)']],
+ services:[['roof','img/roof.jpg','العزل المائي والحراري للأسطح','أسطح مانعة للتسرب 100% وعاكسة للحرارة وطويلة العمر — بدون طبقات تقليدية أو بلاط.','#waterproofing'],['paint','img/paint-roller.jpg','الدهانات الاحترافية','دهانات داخلية وخارجية بإشراف مهندسي دهانات ذوي خبرة، وليس عمالاً عاديين.','#contact'],['court','img/badminton.jpg','إنشاء الملاعب الرياضية','ملاعب ريشة طائرة وكرة سلة ومتعددة الرياضات بمقاييس دولية، مع الأرضيات والمظلات.','#contact'],['build','img/highrise.jpg','المباني والمشاريع التجارية','حلول هندسية وإنشائية للأبراج والمشاريع التجارية.','#contact']],
+ ticks:['سطح مانع للتسرب 100%','أبرد صيفاً وأدفأ شتاءً','تكلفة أقل','يدوم أطول بعدة مرات','صحي وآمن تماماً','لا حاجة لطبقات تقليدية أو بلاط','لا يضيف وزناً على السطح','مظهر نظيف وجذاب'],
+ cats:['الكل','العزل المائي','الدهانات','الملاعب الرياضية','المباني'],
+ projects:[['wp','img/roof.jpg','العزل المائي','مبنى سكني من 6 طوابق','الرياض'],['bd','img/site.jpg','المباني','برج تجاري من 12 طابقاً','جدة'],['pt','img/interior.jpg','الدهانات','دهانات داخلية لفيلا','الدمام'],['sp','img/badminton.jpg','ملعب رياضي','ملعب ريشة طائرة داخلي','الرياض'],['pt','img/room.jpg','الدهانات','تجديد مكاتب','الخبر'],['sp','img/basketball.jpg','ملعب رياضي','ملعب كرة سلة مع مظلة','جدة'],['bd','img/team.jpg','المباني','أعمال الأساسات والهيكل','مكة المكرمة'],['wp','img/house.jpg','العزل المائي','عزل حراري لسطح فيلا حديثة','الرياض']],
+ reviews:[['img/house.jpg','كان الماء يتسرب من السطح في كل موسم أمطار. بعد عزل JS Golden لم تتسرب قطرة واحدة، وأصبحت غرف الدور العلوي أبرد بكثير.','محمد الحربي','مالك فيلا · الرياض'],['img/interior.jpg','حضر المهندس بنفسه لمعاينة الموقع وقدم عرض سعر واضحاً لكل متر مربع. انتهت أعمال الدهان في وقتها وبنظافة تامة.','سارة القحطاني','مالكة شقة · جدة'],['img/badminton.jpg','أنشأوا ملعب الريشة الطائرة الداخلي لنادينا بمقاييس دولية. الأرضية والإضاءة ممتازتان.','فيصل الدوسري','نادٍ رياضي · الدمام']],
+ steps:[['call','استشارة مجانية','اتصل أو راسلنا عبر واتساب'],['visit','زيارة الموقع','مهندس يعاين موقعك'],['quote','عرض السعر','تسعير واضح لكل متر مربع'],['work','تنفيذ العمل','فريقنا الماهر ينجز العمل'],['shield','التسليم والدعم','تسليم العمل ودعم ما بعد البيع']],
+ faqs:[['كم يستغرق العزل المائي للسطح؟','يعتمد على مساحة السطح وحالته. السطح المعتاد بمساحة 100–200 م² يستغرق 3–5 أيام، ونؤكد المدة بعد زيارة الموقع.'],['كيف تُحسب التكلفة؟','لكل متر مربع، شاملة المواد والتركيب. يُحدد السعر النهائي بعد معاينة السطح.'],['هل زيارة الموقع مجانية؟','نعم — الاستشارة وزيارة الموقع مجانيتان تماماً.'],['هل يجب إزالة الطبقات القديمة أو البلاط؟','لا. نظامنا لا يحتاج إلى طبقات تقليدية أو بلاط ولا يضيف وزناً على السطح.'],['هل تقدمون ضماناً؟','نعم، نقدم ضماناً حسب نوع العمل والمواد، وتُكتب مدته في عرض السعر.'],['ما المناطق التي تغطونها؟','تواصل معنا عبر واتساب مع موقعك وسنؤكد لك التغطية.']]
+}};
 
-$('#ticks').innerHTML=['ছাদ শতভাগ পানিরোধী হয়','শীতে ঘর গরম, গ্রীষ্মে ঠান্ডা থাকে','খরচ কম','ছাদ কয়েকগুণ বেশিদিন টেকে','পুরোপুরি স্বাস্থ্যকর','জলছাদ বা টাইলস লাগে না','ছাদের ওজন বাড়ে না','ছাদ দেখতে সুন্দর হয়'].map(t=>`<li>${t}</li>`).join('');
+let L='en';
+const nav=$('#nav'),menu=$('#menu'),track=$('#track'),fl=$('#filters');
+let cat='all',ti=0;
+const catKeys=['all','wp','pt','sp','bd'];
 
-const sq=$('#sqft'),est=$('#est');
-const calc=()=>{const v=Math.max(0,+sq.value||0);est.textContent=v?`৳ ${bn((v*45).toLocaleString('en-IN'))} – ${bn((v*65).toLocaleString('en-IN'))}`:'—';};
-sq.addEventListener('input',calc);calc();
+function drawP(){const d=T[L];track.innerHTML=d.projects.filter(p=>cat==='all'||p[0]===cat).map(([,img,c,t,loc])=>`<div class="proj"><img src="${img}" alt="${esc(t)}"><div class="cap"><small>${esc(c)}</small><b>${esc(t)}</b><span>${esc(loc)}</span></div></div>`).join('');track.scrollTo({left:0});}
+function showT(i){const r=T[L].reviews;ti=(i+r.length)%r.length;const [img,q,n,w]=r[ti];$('#tImg').src=img;$('#tQ').textContent='“'+q+'”';$('#tN').textContent=n;$('#tR').textContent=w;}
+function calc(){const v=Math.max(0,+$('#sqm').value||0);$('#est').textContent=v?`${T[L].cur} ${(v*25).toLocaleString('en-US')} – ${(v*40).toLocaleString('en-US')}`:'—';}
 
-const projects=[
- ['wp','img/roof.jpg','ছাদের ওয়াটারপ্রুফিং','৬ তলা আবাসিক ভবন','মিরপুর, ঢাকা'],
- ['bd','img/site.jpg','বিল্ডিং প্রজেক্ট','১২ তলা কমার্শিয়াল ভবন','গাজীপুর'],
- ['pt','img/interior.jpg','প্রফেশনাল পেইন্টিং','ডুপ্লেক্স বাড়ির ইন্টেরিয়র','বসুন্ধরা, ঢাকা'],
- ['sp','img/badminton.jpg','স্পোর্টস কোর্ট','ইনডোর ব্যাডমিন্টন কোর্ট','নারায়ণগঞ্জ'],
- ['pt','img/room.jpg','প্রফেশনাল পেইন্টিং','অফিস রিনোভেশন','উত্তরা, ঢাকা'],
- ['sp','img/basketball.jpg','স্পোর্টস কোর্ট','বাস্কেটবল কোর্ট ও শেড','সাভার'],
- ['bd','img/team.jpg','বিল্ডিং প্রজেক্ট','ফাউন্ডেশন ও স্ট্রাকচার','কুমিল্লা'],
- ['wp','img/house.jpg','ছাদের ওয়াটারপ্রুফিং','আধুনিক বাড়ির ছাদ ও হিট-প্রুফিং','ধানমন্ডি, ঢাকা']];
-const cats=[['all','সব'],['wp','ওয়াটারপ্রুফিং'],['pt','পেইন্টিং'],['sp','স্পোর্টস কোর্ট'],['bd','বিল্ডিং']];
-const track=$('#track'),fl=$('#filters');
-const drawP=c=>{track.innerHTML=projects.filter(p=>c==='all'||p[0]===c).map(([,img,cat,t,loc])=>`<div class="proj"><img src="${img}" alt="${t}"><div class="cap"><small>${cat}</small><b>${t}</b><span>${loc}</span></div></div>`).join('');track.scrollTo({left:0});};
-fl.innerHTML=cats.map(([k,t],i)=>`<button data-c="${k}" class="${i?'':'on'}">${t}</button>`).join('');
-fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));drawP(b.dataset.c);});
-drawP('all');
-const step=d=>{const card=track.querySelector('.proj');track.scrollBy({left:d*((card?card.offsetWidth:300)+22),behavior:'smooth'});};
+function render(){
+ const d=T[L];
+ document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-t]').forEach(el=>{const v=d[el.dataset.t];if(v==null)return;if(el.hasAttribute('data-html'))el.innerHTML=v;else el.textContent=v;});
+ $('#reasons').innerHTML=d.reasons.map(([k,t,p])=>`<div class="card reason"><div class="ic">${svg(k)}</div><div><h3>${esc(t)}</h3><p>${esc(p)}</p></div></div>`).join('');
+ $('#aboutAcc').innerHTML=d.about.map(([t,p],i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(t)}</button><div class="p">${esc(p)}${i?'':'<div class="thumbs"><img src="img/roof.jpg" alt=""><img src="img/paint-roller.jpg" alt=""><img src="img/badminton.jpg" alt=""></div>'}</div></div>`).join('');
+ $('#svcGrid').innerHTML=d.services.map(([k,img,t,p,h])=>`<div class="card svc"><img src="${img}" alt="${esc(t)}"><div class="in"><div class="ic">${svg(k)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p><a class="more" href="${h}">${esc(d.details)} <span class="arw">→</span></a></div></div>`).join('');
+ $('#ftSvc').innerHTML=d.services.map(s=>`<li><a href="#services">${esc(s[2])}</a></li>`).join('');
+ $('#s').innerHTML=d.services.map(s=>`<option>${esc(s[2])}</option>`).join('');
+ $('#ticks').innerHTML=d.ticks.map(t=>`<li>${esc(t)}</li>`).join('');
+ fl.innerHTML=d.cats.map((t,i)=>`<button data-c="${catKeys[i]}" class="${catKeys[i]===cat?'on':''}">${esc(t)}</button>`).join('');
+ $('#steps').innerHTML=d.steps.map(([k,t,p],i)=>`<div class="step"><em>0${i+1}</em><div class="ic">${svg(k)}</div><b>${esc(t)}</b><p>${esc(p)}</p></div>`).join('');
+ $('#faqList').innerHTML=d.faqs.map(([q,a],i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(q)}</button><div class="p">${esc(a)}</div></div>`).join('');
+ document.querySelectorAll('.lang button').forEach(b=>{const on=b.dataset.lang===L;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+ drawP();showT(ti);calc();
+}
+
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.lang===L)return;L=b.dataset.lang;render();});
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;fl.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));drawP();});
+const step=dir=>{const card=track.querySelector('.proj');const w=(card?card.offsetWidth:300)+22;track.scrollBy({left:dir*w*(L==='ar'?-1:1),behavior:'smooth'});};
 $('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
-track.tabIndex=0;track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
-
-const reviews=[
- ['img/house.jpg','প্রতি বর্ষায় ছাদ দিয়ে পানি পড়ত। JS Golden-এর ওয়াটারপ্রুফিংয়ের পর এক ফোঁটা পানিও আসেনি, আর উপরের তলার ঘর এখন অনেক ঠান্ডা।','মোঃ করিম হোসেন','বাড়ির মালিক · মিরপুর, ঢাকা'],
- ['img/interior.jpg','ইঞ্জিনিয়ার নিজে এসে সাইট দেখে স্কয়ার ফিট হিসেবে পরিষ্কার কোটেশন দিয়েছেন। রঙের কাজ সময়মতো আর খুব পরিচ্ছন্নভাবে শেষ হয়েছে।','নাসরিন আক্তার','ফ্ল্যাট মালিক · উত্তরা, ঢাকা'],
- ['img/badminton.jpg','আমাদের ক্লাবের ইনডোর ব্যাডমিন্টন কোর্ট আন্তর্জাতিক মাপে বানিয়ে দিয়েছে। ফ্লোরিং আর লাইটিং — দুটোই দারুণ।','সাইফুল ইসলাম','স্পোর্টস ক্লাব · নারায়ণগঞ্জ']];
-let ti=0;const showT=i=>{ti=(i+reviews.length)%reviews.length;const [img,q,n,r]=reviews[ti];$('#tImg').src=img;$('#tQ').textContent='“'+q+'”';$('#tN').textContent=n;$('#tR').textContent=r;};
-$('#tp').onclick=()=>showT(ti-1);$('#tn').onclick=()=>showT(ti+1);showT(0);
-
-$('#steps').innerHTML=[['call','ফ্রি কনসালটেশন','কল বা WhatsApp করে যোগাযোগ'],['visit','সাইট ভিজিট','ইঞ্জিনিয়ার এসে সাইট দেখবেন'],['quote','কোটেশন','স্কয়ার ফিট হিসেবে খরচ জানানো হবে'],['work','কাজ সম্পন্ন','দক্ষ টিম দিয়ে কাজ শুরু ও শেষ'],['hand','হস্তান্তর ও সাপোর্ট','কাজ বুঝিয়ে দেওয়া ও পরবর্তী সাপোর্ট']].map(([k,t,d],i)=>`<div class="step"><em>০${bn(i+1)}</em><div class="ic">${svg(k)}</div><b>${t}</b><p>${d}</p></div>`).join('');
-
-$('#faqList').innerHTML=[['ওয়াটারপ্রুফিং করতে কতদিন লাগে?','ছাদের মাপ ও অবস্থার উপর নির্ভর করে। সাধারণত ১,০০০–২,০০০ স্কয়ার ফিট ছাদে ৩–৫ দিনের মধ্যে কাজ শেষ হয়। সাইট ভিজিটের পর সঠিক সময় জানানো হয়।'],['খরচ কীভাবে হিসাব করা হয়?','প্রতি স্কয়ার ফিট হিসেবে, প্রোডাক্ট ও লাগানোর খরচসহ। চূড়ান্ত দাম ছাদের অবস্থা দেখে ঠিক করা হয়।'],['সাইট ভিজিট কি ফ্রি?','হ্যাঁ, কনসালটেশন ও সাইট ভিজিট সম্পূর্ণ ফ্রি।'],['পুরোনো জলছাদ ভাঙতে হবে কি?','না। আমাদের পদ্ধতিতে জলছাদ বা টাইলস লাগে না, ছাদের ওজনও বাড়ে না।'],['কাজের পর ওয়ারেন্টি পাব?','হ্যাঁ, কাজ ও প্রোডাক্ট অনুযায়ী ওয়ারেন্টি দেওয়া হয়। মেয়াদ কোটেশনে লেখা থাকে।'],['ঢাকার বাইরে কাজ করেন?','হ্যাঁ — ঢাকা, গাজীপুর, নারায়ণগঞ্জ, সাভার, কুমিল্লাসহ সারা বাংলাদেশে।']].map(([q,a],i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${q}</button><div class="p">${a}</div></div>`).join('');
-
+track.tabIndex=0;track.addEventListener('keydown',e=>{if(e.key==='ArrowRight')track.scrollBy({left:300,behavior:'smooth'});if(e.key==='ArrowLeft')track.scrollBy({left:-300,behavior:'smooth'});});
+$('#tp').onclick=()=>showT(ti-1);$('#tn').onclick=()=>showT(ti+1);
+$('#sqm').addEventListener('input',calc);
 document.addEventListener('click',e=>{const b=e.target.closest('.acc > button');if(!b)return;const a=b.parentElement;const open=!a.classList.contains('open');a.parentElement.querySelectorAll('.acc').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false');});if(open){a.classList.add('open');b.setAttribute('aria-expanded','true');}});
-
-const nav=$('#nav'),menu=$('#menu');
 menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);};
 nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a===e.target));}});
-
 $('#form').addEventListener('submit',e=>{e.preventDefault();$('#ok').style.display='block';});
+render();
 }
 </script>
 </body>
