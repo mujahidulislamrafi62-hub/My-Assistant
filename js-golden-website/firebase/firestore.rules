@@ -5,7 +5,7 @@ service cloud.firestore {
     // Put the admin login email(s) here, in lowercase.
     function isAdmin() {
       return request.auth != null
-        && request.auth.token.email in ['your-admin-email@example.com'];
+        && request.auth.token.email in ['ADMIN_EMAIL'];
     }
 
     // Website content: everyone can read it, only admins can change it.
