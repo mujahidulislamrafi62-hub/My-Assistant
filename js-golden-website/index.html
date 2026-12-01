@@ -325,8 +325,8 @@ footer a:hover{color:var(--yellow)}
 <div class="top"><div class="wrap">
   <div class="hide-s"><b data-t="topFree">Free site inspection &amp; quotation</b> · <span data-t="topBook">Interior · Exterior · Gypsum</span></div>
   <div class="r">
-    <span class="ltr">+966 50 806 3323</span>
-    <span class="ltr hide-s">jsgoldencompanay@gmail.com</span>
+    <span class="ltr" data-s="phone">+966 50 806 3323</span>
+    <span class="ltr hide-s" data-s="email">jsgoldencompanay@gmail.com</span>
     <div class="lang" role="group" aria-label="Language">
       <button data-lang="en" class="on" aria-pressed="true">EN</button>
       <button data-lang="ar" aria-pressed="false">العربية</button>
@@ -350,7 +350,7 @@ footer a:hover{color:var(--yellow)}
   <div class="wrap">
     <div>
       <div class="eyebrow" data-t="heroTag">Painting &amp; gypsum specialists</div>
-      <h1 data-t="heroH" data-html>Premium <span class="hl">painting &amp; gypsum</span> finishes for homes and businesses</h1>
+      <h1 data-t="heroH">Premium <span class="hl">painting &amp; gypsum</span> finishes for homes and businesses</h1>
       <p class="lead" data-t="heroP">From a single room to a complete tower: interior and exterior painting, gypsum ceilings and decorative finishes, run by engineers.</p>
       <div class="ctas"><a class="btn" href="#contact"><span data-t="freeConsult">Get a free quote</span> <span class="arw">→</span></a><a class="btn line" href="#projects" data-t="viewWork">See our work</a></div>
       <div class="hero-meta">
@@ -360,42 +360,42 @@ footer a:hover{color:var(--yellow)}
       </div>
     </div>
     <div class="hero-art">
-      <div class="ph"><img src="img/hero-living.jpg" alt=""></div>
+      <div class="ph"><img src="img/hero-living.jpg" alt="" data-img="hero"></div>
       <div class="tagc"><img src="brand/mark-color.svg" alt=""><div><b data-t="tagB">Commitment · Quality · Integrity</b><span data-t="tagS">Golden Company</span></div></div>
     </div>
   </div>
 </section>
 
-<div class="ticker" aria-hidden="true"><div class="run" id="ticker"></div></div>
+<div class="ticker" aria-hidden="true" data-sec="ticker"><div class="run" id="ticker"></div></div>
 
-<section class="band soft"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="rTag">Why JS Golden</div><h2 data-t="rH" data-html>Engineer-supervised crews, premium paint, clean sites</h2></div>
+<section class="band soft" data-sec="reasons"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="rTag">Why JS Golden</div><h2 data-t="rH">Engineer-supervised crews, premium paint, clean sites</h2></div>
   <div class="grid3" id="reasons"></div>
 </div></section>
 
-<section class="band" id="about"><div class="wrap about">
+<section class="band" id="about" data-sec="about"><div class="wrap about">
   <div class="collage">
-    <img class="a" src="img/feature-wall.jpg" alt="">
-    <img class="b" src="img/paint-roller.jpg" alt="">
+    <img class="a" src="img/feature-wall.jpg" alt="" data-img="aboutA">
+    <img class="b" src="img/paint-roller.jpg" alt="" data-img="aboutB">
     <div class="exp"><b data-t="expB">Engineer-led</b><span data-t="expT">supervision on every job</span></div>
   </div>
   <div>
     <div class="eyebrow" data-t="aTag">About us</div>
-    <h2 data-t="aH" data-html>Painting and gypsum contractor for homes, offices and <span class="hl">whole buildings</span></h2>
+    <h2 data-t="aH">Painting and gypsum contractor for homes, offices and <span class="hl">whole buildings</span></h2>
     <p class="lead" data-t="aP">JS Golden Company is a painting and gypsum contractor. We work on homes, villas, offices and whole buildings, with crews supervised by an engineer and handover on the date set in the quotation.</p>
     <div id="aboutAcc" style="margin-top:26px"></div>
     <div style="margin-top:30px"><a class="btn" href="#services"><span data-t="ourServices">Our services</span> <span class="arw">→</span></a></div>
   </div>
 </div></section>
 
-<section class="band soft" id="services"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="sTag">What we do</div><h2 data-t="sH" data-html>Our services</h2><p class="lead" data-t="sP">Every job is supervised by an engineer and finished with premium materials.</p></div>
+<section class="band soft" id="services" data-sec="services"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="sTag">What we do</div><h2 data-t="sH">Our services</h2><p class="lead" data-t="sP">Every job is supervised by an engineer and finished with premium materials.</p></div>
   <div class="svc-grid" id="svcGrid"></div>
-  <div class="also"><div><b data-t="alsoH">Also available:</b> <span data-t="alsoP">rooftop waterproofing and heat-proofing, to protect a freshly finished interior.</span></div><a class="btn dark" href="#contact" data-t="askUs">Ask us</a></div>
+  <div class="also" data-sec="also"><div><b data-t="alsoH">Also available:</b> <span data-t="alsoP">rooftop waterproofing and heat-proofing, to protect a freshly finished interior.</span></div><a class="btn dark" href="#contact" data-t="askUs">Ask us</a></div>
 </div></section>
 
-<section class="band contract dk" id="contracts">
-  <img src="img/building-exterior.jpg" alt="">
+<section class="band contract dk" id="contracts" data-sec="contracts">
+  <img src="img/building-exterior.jpg" alt="" data-img="contracts">
   <div class="wrap">
     <div>
       <div class="eyebrow" data-t="kTag">Full building contracts</div>
@@ -408,15 +408,15 @@ footer a:hover{color:var(--yellow)}
   </div>
 </section>
 
-<section class="band"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="palTag">Colour ideas</div><h2 data-t="palH" data-html>Colour palette ideas</h2></div>
+<section class="band" data-sec="palettes"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="palTag">Colour ideas</div><h2 data-t="palH">Colour palette ideas</h2></div>
   <div class="pal-tabs" id="palTabs"></div>
   <div class="pal" id="pal"></div>
 </div></section>
 
-<section class="band soft" id="projects"><div class="wrap">
+<section class="band soft" id="projects" data-sec="projects"><div class="wrap">
   <div class="gal-head">
-    <div class="head"><div class="eyebrow" data-t="gTag">Portfolio</div><h2 data-t="gH" data-html>Recent projects</h2></div>
+    <div class="head"><div class="eyebrow" data-t="gTag">Portfolio</div><h2 data-t="gH">Recent projects</h2></div>
     <div class="arrows"><button id="prev" aria-label="Previous"><span class="arw">←</span></button><button id="next" aria-label="Next"><span class="arw">→</span></button></div>
   </div>
   <div class="filters" id="filters"></div>
@@ -424,16 +424,10 @@ footer a:hover{color:var(--yellow)}
   <p style="margin-top:12px"><span class="demo" data-t="demoGal">Demo photos and project names, to be replaced with real work</span></p>
 </div></section>
 
-<section class="count"><div class="wrap">
-  <div><b class="num">500<i>+</i></b><span data-t="c1">Projects completed</span></div>
-  <div><b class="num">1M<i>+</i></b><span data-t="c2">Square metres painted</span></div>
-  <div><b class="num">40<i>+</i></b><span data-t="c3">Painters and gypsum fitters</span></div>
-  <div><b class="num">10<i>+</i></b><span data-t="c4">Years of experience</span></div>
-  <p style="grid-column:1/-1;margin:0"><span class="demo" data-t="demoNum">Demo figures, to be replaced with real numbers</span></p>
-</div></section>
+<section class="count" data-sec="counters"><div class="wrap" id="counters"></div></section>
 
-<section class="band"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="tTag">Testimonials</div><h2 data-t="tH" data-html>Client reviews</h2></div>
+<section class="band" data-sec="reviews"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="tTag">Testimonials</div><h2 data-t="tH">Client reviews</h2></div>
   <div class="tes">
     <div class="tw"><img id="tImg" src="img/living-warm.jpg" alt=""></div>
     <div>
@@ -446,13 +440,13 @@ footer a:hover{color:var(--yellow)}
   </div>
 </div></section>
 
-<section class="band soft"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="prTag">How we work</div><h2 data-t="prH" data-html>From first call to handover</h2></div>
+<section class="band soft" data-sec="process"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="prTag">How we work</div><h2 data-t="prH">From first call to handover</h2></div>
   <div class="steps" id="steps"></div>
 </div></section>
 
-<section class="band" id="estimate"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="eTag">Quick estimate</div><h2 data-t="eH" data-html>Project cost estimate</h2><p class="lead" data-t="eP">Pick a service and enter the area for a ballpark figure. The final quotation is free after a site visit.</p></div>
+<section class="band" id="estimate" data-sec="estimate"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="eTag">Quick estimate</div><h2 data-t="eH">Project cost estimate</h2><p class="lead" data-t="eP">Pick a service and enter the area for a ballpark figure. The final quotation is free after a site visit.</p></div>
   <div class="est">
     <div class="l">
       <label for="eSvc" data-t="eSvcL">Service</label>
@@ -470,21 +464,21 @@ footer a:hover{color:var(--yellow)}
   </div>
 </div></section>
 
-<section class="band soft" id="faq"><div class="wrap">
-  <div class="head c"><div class="eyebrow">FAQ</div><h2 data-t="fH">Common questions</h2></div>
+<section class="band soft" id="faq" data-sec="faq"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="faqTag">FAQ</div><h2 data-t="fH">Common questions</h2></div>
   <div class="faq" id="faqList"></div>
 </div></section>
 
-<section class="band" id="contact"><div class="wrap">
-  <div class="head c"><div class="eyebrow" data-t="ctTag">Contact</div><h2 data-t="ctH" data-html>Tell us about your project</h2></div>
+<section class="band" id="contact" data-sec="contact"><div class="wrap">
+  <div class="head c"><div class="eyebrow" data-t="ctTag">Contact</div><h2 data-t="ctH">Tell us about your project</h2></div>
   <div class="contact">
     <div class="cinfo dk">
       <h3 data-t="ciH">Consultation is free</h3>
-      <div class="ci"><div class="ic" id="ic1"></div><div><small data-t="lHot">Phone / WhatsApp</small><span class="ltr">+966 50 806 3323</span></div></div>
-      <div class="ci"><div class="ic" id="ic2"></div><div><small data-t="lMail">Email</small><span class="ltr">jsgoldencompanay<wbr>@gmail.com</span></div></div>
+      <div class="ci"><div class="ic" id="ic1"></div><div><small data-t="lHot">Phone / WhatsApp</small><span class="ltr" data-s="phone">+966 50 806 3323</span></div></div>
+      <div class="ci"><div class="ic" id="ic2"></div><div><small data-t="lMail">Email</small><span class="ltr" data-s="email">jsgoldencompanay<wbr>@gmail.com</span></div></div>
       <div class="ci"><div class="ic" id="ic3"></div><div><small data-t="lOffice">Office</small><span data-t="office">Office address</span> <span class="demo" data-t="demo">demo</span></div></div>
       <div class="ci"><div class="ic" id="ic4"></div><div><small data-t="lHours">Hours</small><span data-t="hours">Sat – Thu, 9:00 AM – 7:00 PM</span></div></div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px"><a class="btn wa" href="https://wa.me/966508063323" target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://maps.google.com" target="_blank" rel="noopener" data-t="mapLink">Google Maps</a></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px"><a class="btn wa" href="https://wa.me/966508063323" data-wa target="_blank" rel="noopener">WhatsApp</a><a class="btn ghost" href="https://maps.google.com" data-map target="_blank" rel="noopener" data-t="mapLink">Google Maps</a></div>
     </div>
     <form class="form" id="form">
       <h3 data-t="fmH">Request a free quote</h3>
@@ -508,10 +502,10 @@ footer a:hover{color:var(--yellow)}
   </div>
 </div></section>
 
-<section class="cta">
+<section class="cta" data-sec="cta">
   <div class="wrap">
     <div><h2 data-t="ctaH">Book a free site visit</h2><p data-t="ctaP">An engineer measures the space and sends an itemised quotation.</p></div>
-    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn white" href="tel:+966508063323" data-t="callNow">Call now</a><a class="btn wa" href="https://wa.me/966508063323" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn white" href="tel:+966508063323" data-tel data-t="callNow">Call now</a><a class="btn wa" href="https://wa.me/966508063323" data-wa target="_blank" rel="noopener">WhatsApp</a></div>
   </div>
 </section>
 
@@ -521,169 +515,89 @@ footer a:hover{color:var(--yellow)}
       <img class="flogo" src="brand/logo-white.svg" alt="JS Golden Company">
       <p style="margin-top:18px;max-width:340px" data-t="ftP">Premium painting, gypsum ceilings and decorative finishes for homes, offices and whole buildings.</p>
       <div class="soc">
-        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/></svg></a>
-        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 2c-2.7 0-3.1 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15.1 2 14.7 2 12 2z"/></svg></a>
-        <a href="#" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.3 6.2V8.6a7.8 7.8 0 0 0 4.5 1.4V6.7a4.5 4.5 0 0 1-4.5-4.7z"/></svg></a>
-        <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
+        <a href="#" aria-label="Facebook" data-soc="facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/></svg></a>
+        <a href="#" aria-label="Instagram" data-soc="instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 12 16.7 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 2c-2.7 0-3.1 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15.1 2 14.7 2 12 2z"/></svg></a>
+        <a href="#" aria-label="TikTok" data-soc="tiktok" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.5 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.3 6.3 0 1 0 5.3 6.2V8.6a7.8 7.8 0 0 0 4.5 1.4V6.7a4.5 4.5 0 0 1-4.5-4.7z"/></svg></a>
+        <a href="#" aria-label="YouTube" data-soc="youtube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12 31 31 0 0 0 1 16.8a3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a>
       </div>
     </div>
     <div><h4 data-t="ftLinks">Quick links</h4><ul><li><a href="#about" data-t="nAbout">About</a></li><li><a href="#contracts" data-t="nContracts">Contracts</a></li><li><a href="#projects" data-t="nProjects">Projects</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact" data-t="nContact">Contact</a></li></ul></div>
     <div><h4 data-t="nServices">Services</h4><ul id="ftSvc"></ul></div>
-    <div><h4 data-t="nContact">Contact</h4><ul><li class="ltr">+966 50 806 3323</li><li class="ltr">jsgoldencompanay<wbr>@gmail.com</li><li data-t="hours">Sat – Thu, 9:00 AM – 7:00 PM</li></ul></div>
+    <div><h4 data-t="nContact">Contact</h4><ul><li class="ltr" data-s="phone">+966 50 806 3323</li><li class="ltr" data-s="email">jsgoldencompanay<wbr>@gmail.com</li><li data-t="hours">Sat – Thu, 9:00 AM – 7:00 PM</li></ul></div>
   </div>
   <div class="copy"><span>© 2026 JS Golden Company. <span data-t="rights">All rights reserved.</span></span><span>Commitment · Quality · Integrity</span></div>
 </div></footer>
 
 <div class="float">
-  <a class="w" href="https://wa.me/966508063323" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.6L3 21z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1.1-1.6-2.1-1.1-1 .8a4.4 4.4 0 0 1-2-2l.8-1-1.1-2.1L9 8.8z" fill="#fff"/></svg></a>
-  <a class="c" href="tel:+966508063323" aria-label="Call"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></a>
+  <a class="w" href="https://wa.me/966508063323" data-wa target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.6L3 21z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M9 8.8c0 3.3 2.9 6.2 6.2 6.2l1.1-1.6-2.1-1.1-1 .8a4.4 4.4 0 0 1-2-2l.8-1-1.1-2.1L9 8.8z" fill="#fff"/></svg></a>
+  <a class="c" href="tel:+966508063323" data-tel aria-label="Call"><svg viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></a>
 </div>
 
+<script src="icons.js"></script>
+<script src="content.js"></script>
+<script src="firebase-config.js"></script>
 <script>
 {
-const $=s=>document.querySelector(s);
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const ic={
- roller:'<rect x="3" y="3" width="14" height="6" rx="1"/><path d="M17 6h3v5h-8v3M11 14h2v7h-2z"/>',
- house:'<path d="M3 11 12 4l9 7M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/>',
- ceiling:'<path d="M3 5h18M5 5v3h14V5M8 8v2h8V8"/><path d="M12 10v4"/><circle cx="12" cy="16" r="2"/>',
- wall:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M3 14h18M9 4v5M15 9v5M9 14v6"/>',
- brush:'<path d="M18 2l4 4-9 9-4-4z"/><path d="M9 11c-3 0-5 2-5 5 0 2-1 3-2 4 4 1 9 0 10-4"/>',
- building:'<path d="M4 21V5l8-2v18M12 8h8v13M7 8h2M7 12h2M7 16h2M15 12h2M15 16h2M2 21h20"/>',
- badge:'<circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-3 5 3-1.5-8.5"/>',
- shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
- clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
- call:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
- mail:'<rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 7 9 6 9-6"/>',
- pin:'<path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
- palette:'<path d="M12 3a9 9 0 1 0 0 18c1.7 0 2-1.3 1.3-2.3-.8-1-.3-2.7 1.4-2.7H17a4 4 0 0 0 4-4c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/>',
- quote:'<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>'
-};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* [[word]] in any text becomes the brand-gradient highlight; everything else is escaped */
+const fmt=s=>esc(s).replace(/\[\[([\s\S]*?)\]\]/g,'<span class="hl">$1</span>');
+const safeUrl=u=>{u=String(u||'').trim();return /^(https?:|tel:|mailto:|img\/|brand\/|\.\/|\/)/i.test(u)?u:'#';};
+const ic=window.SITE_ICON_PATHS;
 ic.visit=ic.pin;
-const svg=k=>`<svg viewBox="0 0 24 24">${ic[k]}</svg>`;
-['call','mail','pin','clock'].forEach((k,i)=>$('#ic'+(i+1)).innerHTML=svg(k));
+const svg=k=>`<svg viewBox="0 0 24 24">${ic[k]||ic.roller}</svg>`;
+window.SITE_ICONS=Object.keys(ic);
+['call','mail','pin','clock'].forEach((k,i)=>{const e=$('#ic'+(i+1));if(e)e.innerHTML=svg(k);});
 
-const T={
-en:{
- topFree:'Free site inspection & quotation',topBook:'Interior · Exterior · Gypsum',
- nHome:'Home',nAbout:'About',nServices:'Services',nContracts:'Contracts',nProjects:'Projects',nEstimate:'Estimate',nContact:'Contact',getQuote:'Get a quote',
- heroTag:'Painting & gypsum specialists',
- heroH:'Premium <span class="hl">painting &amp; gypsum</span> finishes for homes and businesses',
- heroP:'From a single room to a complete tower: interior and exterior painting, gypsum ceilings and decorative finishes, run by engineers.',
- freeConsult:'Get a free quote',viewWork:'See our work',m1:'Spaces finished',m2:'Years in the trade',m3:'Client rating',
- ticker:['Interior painting','Exterior painting','Gypsum ceilings','Gypsum partitions','Decorative finishes','Full building contracts','Villas, offices and towers'],
- rTag:'Why JS Golden',rH:'Engineer-supervised crews, premium paint, clean sites',
- aTag:'About us',aH:'Painting and gypsum contractor for homes, offices and <span class="hl">whole buildings</span>',
- aP:'JS Golden Company is a painting and gypsum contractor. We work on homes, villas, offices and whole buildings, with crews supervised by an engineer and handover on the date set in the quotation.',
- expB:'Engineer-led',expT:'supervision on every job',tagB:'Commitment · Quality · Integrity',tagS:'JS Golden Company',hm1b:'Free',hm1:'site visit and quotation',hm2b:'Inside & out',hm2:'interior and exterior painting',hm3b:'Whole buildings',hm3:'painting and gypsum contracts',demoNum:'Demo figures, to be replaced with real numbers',ourServices:'Our services',
- sTag:'What we do',sH:'Our services',sP:'Every job is supervised by an engineer and finished with premium materials.',details:'Ask about this',
- alsoH:'Also available:',alsoP:'rooftop waterproofing and heat-proofing, to protect a freshly finished interior.',askUs:'Ask us',
- kTag:'Full building contracts',kH:'Whole-building painting, inside and out',
- kP:'We take complete painting and gypsum contracts for entire buildings: one team, one schedule and one contact person from survey to handover.',kBtn:'Request a contract quote',
- kChecks:['A site engineer and supervisor on every contract','Clear bill of quantities, timeline and milestone payments','Premium branded paints, applied to the manufacturer\'s system','Floors and fittings protected; site cleaned daily'],
- ctypes:[['Residential towers','Apartments and common areas'],['Villas and compounds','Interior and exterior'],['Offices','Fit-out and repaint'],['Hotels','Rooms, lobbies and halls'],['Retail and malls','Shops and showrooms'],['Schools and clinics','Durable, washable finishes']],
- palTag:'Colour ideas',palH:'Colour palette ideas',palCta:'Get this look',
- pals:[['Warm neutral','Soft beiges and creams for calm living rooms.','img/living-neutral.jpg',[['#efe7da','Linen'],['#d9c8ae','Sand'],['#b59a78','Taupe'],['#6f5a44','Walnut']]],['Deep teal','One bold accent wall gives a room depth and character.','img/hero-living.jpg',[['#1f4e55','Teal'],['#e9e4da','Ivory'],['#c08a4d','Cognac'],['#2b2b2b','Charcoal']]],['Modern grey','Clean greys for bedrooms and offices with a hotel feel.','img/bedroom-grey.jpg',[['#f2f2f0','Chalk'],['#cfd1d1','Mist'],['#8d9294','Slate'],['#3d4144','Graphite']]]],
- gTag:'Portfolio',gH:'Recent projects',demoGal:'Demo photos and project names, to be replaced with real work',
- cats:['All','Interior','Exterior','Gypsum','Offices'],
- projects:[['in','img/hero-living.jpg','Interior','Villa living room feature wall','Riyadh'],['gy','img/gypsum-ceiling.jpg','Gypsum','Gypsum ceiling with recessed lighting','Jeddah'],['ex','img/villa-exterior.jpg','Exterior','Modern villa exterior','Riyadh'],['of','img/office-corridor.jpg','Offices','Corporate office repaint','Dammam'],['gy','img/bedroom-decor.jpg','Gypsum','Master bedroom gypsum and decor','Khobar'],['in','img/dining.jpg','Interior','Dining room colour scheme','Jeddah'],['ex','img/house-exterior.jpg','Exterior','Residential villa facade','Makkah'],['of','img/office-lounge.jpg','Offices','Office lounge fit-out','Riyadh'],['in','img/decor-soft.jpg','Interior','Full apartment repaint','Madinah']],
- c1:'Projects completed',c2:'Square metres painted',c3:'Painters and gypsum fitters',c4:'Years of experience',
- tTag:'Testimonials',tH:'Client reviews',demoRev:'Sample reviews, to be replaced with real client feedback',
- reviews:[['img/living-warm.jpg','They painted our whole villa inside and out and put gypsum ceilings in the majlis. The finish is flawless, and the house was left clean every evening.','Mohammed Al-Harbi','Villa owner · Riyadh'],['img/office-lounge.jpg','They repainted our office over two weekends, so work never stopped. The quotation was clear, they kept to the schedule, and the place looks new.','Sara Al-Qahtani','Operations manager · Jeddah'],['img/building-exterior.jpg','JS Golden ran the full painting contract for our residential building. We had one engineer to call for the whole job, and the schedule held.','Faisal Al-Dosari','Property developer · Dammam']],
- prTag:'How we work',prH:'From first call to handover',stepW:'Step',
- steps:[['call','Free consultation','Call or WhatsApp us'],['visit','Site visit','An engineer measures and advises'],['quote','Quotation','Itemised price per square metre'],['roller','Painting and gypsum','Skilled crew, protected site'],['shield','Handover','Final check, touch-ups and warranty']],
- eTag:'Quick estimate',eH:'Project cost estimate',eP:'Pick a service and enter the area for a ballpark figure. The final quotation is free after a site visit.',
- eSvcL:'Service',eAreaL:'Area (m²)',eHint:'For walls, floor area × 3 is a fair rough guide.',eRes:'Estimated cost',demoPrice:'demo rates',bookVisit:'Book a free site visit',
- rates:[['Interior painting',15,25],['Exterior painting',20,35],['Gypsum ceiling',60,120],['Gypsum partition or feature wall',80,150],['Decorative or textured finish',45,90]],
- fH:'Common questions',
- faqs:[['How long does it take to paint a villa?','A typical villa interior takes 7 to 14 days, depending on size and condition. You get an exact schedule with the quotation.'],['Which paint brands do you use?','Premium brands only. Your quotation names the exact paint system, primer and number of coats.'],['Do you do gypsum ceilings and designs?','Yes: gypsum board ceilings, cornices, lighting coves, partitions and custom designs, finished and painted by our own crew.'],['Do you take full building contracts?','Yes. We handle complete interior and exterior painting and gypsum work for towers, compounds, offices and commercial buildings.'],['Will you protect my furniture and floors?','Always. Floors and furniture are covered, fittings are masked, and the site is cleaned every day.'],['Do you give a warranty?','Yes. A written warranty comes with every job; the period depends on the work and paint system and is stated in your quotation.']],
- ctTag:'Contact',ctH:'Tell us about your project',ciH:'Consultation is free',
- lHot:'Phone / WhatsApp',lMail:'Email',lOffice:'Office',office:'Office address',demo:'demo',lHours:'Hours',hours:'Sat – Thu, 9:00 AM – 7:00 PM',mapLink:'Google Maps',
- fmH:'Request a free quote',fmName:'Your name',fmPhone:'Mobile number',fmSvc:'Service',fmType:'Property type',fmArea:'City / area',fmSize:'Approx. area (m²)',fmMsg:'Details (optional)',fmSend:'Send request',
- types:['Apartment','Villa','Office','Whole building','Shop or showroom'],
- fmOk:'Thank you. This is a demo form; once the backend is connected, requests will reach us directly. For now, please message us on WhatsApp.',
- ctaH:'Book a free site visit',ctaP:'An engineer measures the space and sends an itemised quotation.',callNow:'Call now',
- ftP:'Premium painting, gypsum ceilings and decorative finishes for homes, offices and whole buildings.',ftLinks:'Quick links',rights:'All rights reserved.',
- reasons:[['badge','Skilled crews','Experienced painters and gypsum fitters, with an engineer supervising every job.'],['palette','Premium materials','Top-brand paints and gypsum boards, applied to the manufacturer\'s system so the finish lasts.'],['clock','On time, clean sites','Agreed dates, covered furniture and floors, and a tidy site at the end of each day.']],
- about:[['Our mission','Flawless painting and gypsum work that adds real value to a home or building, at an honest price.'],['Our vision','To be the first name people call for premium painting and decoration contracts in the region.'],['Our story','Founded by engineers from large construction projects, JS Golden grew into a full painting and gypsum team. (demo text)']],
- services:[['roller','img/living-warm.jpg','Interior painting','Walls, ceilings, doors and trims for apartments, villas and offices.'],['house','img/villa-exterior.jpg','Exterior painting','Weather-resistant facade coatings that protect the building and keep it looking new.'],['ceiling','img/gypsum-ceiling.jpg','Gypsum ceilings','Modern gypsum ceilings with cornices, lighting coves and hidden LED lines.'],['wall','img/bedroom-decor.jpg','Gypsum walls and decor','Partitions, TV walls, niches and custom gypsum designs.'],['brush','img/feature-wall.jpg','Decorative finishes','Feature walls, textures, stucco and special-effect paints.'],['building','img/building-exterior.jpg','Full building contracts','Complete interior and exterior painting and gypsum work for whole buildings.']]
-},
-ar:{
- topFree:'معاينة وعرض سعر مجاني',topBook:'داخلي · خارجي · جبس',
- nHome:'الرئيسية',nAbout:'من نحن',nServices:'خدماتنا',nContracts:'العقود',nProjects:'أعمالنا',nEstimate:'التكلفة',nContact:'اتصل بنا',getQuote:'اطلب عرض سعر',
- heroTag:'متخصصون في الدهانات والجبس',
- heroH:'تشطيبات <span class="hl">دهانات وجبس</span> فاخرة للمنازل والشركات',
- heroP:'من غرفة واحدة إلى برج كامل: دهانات داخلية وخارجية، أسقف جبس وتشطيبات ديكورية، بإشراف مهندسين.',
- freeConsult:'احصل على عرض سعر مجاني',viewWork:'شاهد أعمالنا',m1:'مساحة منجزة',m2:'سنوات في المهنة',m3:'تقييم العملاء',
- ticker:['دهانات داخلية','دهانات خارجية','أسقف جبس','قواطع جبس','تشطيبات ديكورية','عقود مبانٍ كاملة','فلل ومكاتب وأبراج'],
- rTag:'لماذا JS Golden',rH:'فرق بإشراف مهندسين، دهانات فاخرة، ومواقع نظيفة',
- aTag:'من نحن',aH:'مقاول دهانات وجبس للمنازل والمكاتب <span class="hl">والمباني الكاملة</span>',
- aP:'شركة JS Golden مقاول دهانات وجبس. نعمل في المنازل والفلل والمكاتب والمباني الكاملة، بفرق يشرف عليها مهندس، ونسلّم في الموعد المحدد في عرض السعر.',
- expB:'بإشراف مهندس',expT:'على كل عمل',tagB:'التزام · جودة · نزاهة',tagS:'شركة JS Golden',hm1b:'مجاناً',hm1:'زيارة الموقع وعرض السعر',hm2b:'داخلي وخارجي',hm2:'دهانات داخلية وخارجية',hm3b:'مبانٍ كاملة',hm3:'عقود دهانات وجبس',demoNum:'أرقام تجريبية، ستُستبدل بالأرقام الحقيقية',ourServices:'خدماتنا',
- sTag:'ماذا نقدم',sH:'خدماتنا',sP:'كل عمل بإشراف مهندس وبمواد عالية الجودة.',details:'اسأل عن الخدمة',
- alsoH:'متوفر أيضاً:',alsoP:'العزل المائي والحراري للأسطح لحماية التشطيبات الجديدة.',askUs:'اسألنا',
- kTag:'عقود المباني الكاملة',kH:'دهان المبنى بالكامل من الداخل والخارج',
- kP:'نتولى عقود الدهانات والجبس للمباني الكاملة: فريق واحد، جدول واحد، وشخص واحد للتواصل من المعاينة حتى التسليم.',kBtn:'اطلب عرض سعر لعقد',
- kChecks:['مهندس موقع ومشرف لكل عقد','جدول كميات واضح وجدول زمني ودفعات حسب الإنجاز','دهانات فاخرة تُطبق وفق نظام المصنع','حماية الأرضيات والتجهيزات وتنظيف الموقع يومياً'],
- ctypes:[['الأبراج السكنية','الشقق والمناطق المشتركة'],['الفلل والمجمعات','داخلي وخارجي'],['المكاتب','تجهيز وإعادة دهان'],['الفنادق','غرف وردهات وقاعات'],['المحلات والمولات','محلات ومعارض'],['المدارس والعيادات','تشطيبات متينة قابلة للغسل']],
- palTag:'أفكار الألوان',palH:'أفكار تنسيق الألوان',palCta:'احصل على هذا التصميم',
- pals:[['محايد دافئ','درجات البيج والكريمي الهادئة لغرف المعيشة.','img/living-neutral.jpg',[['#efe7da','كتّان'],['#d9c8ae','رملي'],['#b59a78','بني فاتح'],['#6f5a44','جوزي']]],['أزرق مخضر عميق','جدار مميز واحد يمنح الغرفة عمقاً وشخصية.','img/hero-living.jpg',[['#1f4e55','تركوازي'],['#e9e4da','عاجي'],['#c08a4d','كونياك'],['#2b2b2b','فحمي']]],['رمادي عصري','درجات رمادية نظيفة لغرف النوم والمكاتب بطابع فندقي.','img/bedroom-grey.jpg',[['#f2f2f0','طباشيري'],['#cfd1d1','ضبابي'],['#8d9294','أردوازي'],['#3d4144','جرافيت']]]],
- gTag:'معرض الأعمال',gH:'أحدث المشاريع',demoGal:'صور وأسماء مشاريع تجريبية، ستُستبدل بأعمال حقيقية',
- cats:['الكل','داخلي','خارجي','جبس','مكاتب'],
- projects:[['in','img/hero-living.jpg','داخلي','جدار مميز في صالة فيلا','الرياض'],['gy','img/gypsum-ceiling.jpg','جبس','سقف جبس مع إضاءة مخفية','جدة'],['ex','img/villa-exterior.jpg','خارجي','واجهة فيلا حديثة','الرياض'],['of','img/office-corridor.jpg','مكاتب','إعادة دهان مكاتب شركة','الدمام'],['gy','img/bedroom-decor.jpg','جبس','جبس وديكور غرفة نوم رئيسية','الخبر'],['in','img/dining.jpg','داخلي','تنسيق ألوان غرفة طعام','جدة'],['ex','img/house-exterior.jpg','خارجي','واجهة فيلا سكنية','مكة المكرمة'],['of','img/office-lounge.jpg','مكاتب','تجهيز صالة مكتب','الرياض'],['in','img/decor-soft.jpg','داخلي','إعادة دهان شقة كاملة','المدينة المنورة']],
- c1:'مشروع منجز',c2:'متر مربع مدهون',c3:'فني دهان وجبس',c4:'سنوات من الخبرة',
- tTag:'آراء العملاء',tH:'آراء العملاء',demoRev:'آراء تجريبية، ستُستبدل بآراء عملاء حقيقيين',
- reviews:[['img/living-warm.jpg','دهنوا فيلتنا كاملة من الداخل والخارج وركّبوا أسقف جبس في المجلس. التشطيب ممتاز، وكان البيت يُترك نظيفاً كل مساء.','محمد الحربي','مالك فيلا · الرياض'],['img/office-lounge.jpg','أعادوا دهان مكتبنا خلال عطلتي نهاية أسبوع دون أن يتوقف العمل. عرض السعر واضح، والتزموا بالجدول، والمكان يبدو جديداً.','سارة القحطاني','مديرة العمليات · جدة'],['img/building-exterior.jpg','تولّت JS Golden عقد الدهانات الكامل لمبنانا السكني. كان لدينا مهندس واحد نتواصل معه طوال العمل، والتزموا بالجدول.','فيصل الدوسري','مطور عقاري · الدمام']],
- prTag:'كيف نعمل',prH:'من أول اتصال حتى التسليم',stepW:'الخطوة',
- steps:[['call','استشارة مجانية','اتصل أو راسلنا عبر واتساب'],['visit','زيارة الموقع','مهندس يقيس ويقدّم المشورة'],['quote','عرض السعر','سعر مفصّل لكل متر مربع'],['roller','الدهان والجبس','فريق ماهر وموقع محمي'],['shield','التسليم','فحص نهائي ولمسات أخيرة وضمان']],
- eTag:'تقدير سريع',eH:'تقدير تكلفة المشروع',eP:'اختر الخدمة وأدخل المساحة لتحصل على رقم تقريبي. عرض السعر النهائي مجاني بعد زيارة الموقع.',
- eSvcL:'الخدمة',eAreaL:'المساحة (م²)',eHint:'للجدران: مساحة الأرضية × 3 تقدير تقريبي مناسب.',eRes:'التكلفة التقديرية',demoPrice:'أسعار تجريبية',bookVisit:'احجز زيارة مجانية',
- rates:[['دهانات داخلية',15,25],['دهانات خارجية',20,35],['سقف جبس',60,120],['قواطع أو جدار جبس مميز',80,150],['تشطيب ديكوري أو تكسية',45,90]],
- fH:'أسئلة شائعة',
- faqs:[['كم يستغرق دهان فيلا؟','يستغرق دهان فيلا من الداخل عادة من 7 إلى 14 يوماً حسب المساحة والحالة، ويصلك جدول دقيق مع عرض السعر.'],['ما الدهانات التي تستخدمونها؟','نستخدم علامات فاخرة فقط، ويذكر عرض السعر نظام الدهان والأساس وعدد الطبقات بالتحديد.'],['هل تنفذون أسقف وتصاميم الجبس؟','نعم: أسقف جبس بورد، كرانيش، إضاءة مخفية، قواطع وتصاميم خاصة، مع الدهان والتشطيب بفريقنا.'],['هل تتولون عقود المباني الكاملة؟','نعم. ننفذ أعمال الدهانات والجبس الداخلية والخارجية للأبراج والمجمعات والمكاتب والمباني التجارية.'],['هل تحمون الأثاث والأرضيات؟','دائماً. نغطي الأرضيات والأثاث ونحمي التجهيزات وننظف الموقع يومياً.'],['هل تقدمون ضماناً؟','نعم. يرافق كل عمل ضمان مكتوب، وتعتمد مدته على نوع العمل ونظام الدهان وتُذكر في عرض السعر.']],
- ctTag:'اتصل بنا',ctH:'حدّثنا عن مشروعك',ciH:'الاستشارة مجانية',
- lHot:'الهاتف / واتساب',lMail:'البريد الإلكتروني',lOffice:'المكتب',office:'عنوان المكتب',demo:'تجريبي',lHours:'ساعات العمل',hours:'السبت – الخميس، 9 صباحاً – 7 مساءً',mapLink:'خرائط Google',
- fmH:'اطلب عرض سعر مجاني',fmName:'الاسم',fmPhone:'رقم الجوال',fmSvc:'الخدمة',fmType:'نوع العقار',fmArea:'المدينة / الحي',fmSize:'المساحة التقريبية (م²)',fmMsg:'التفاصيل (اختياري)',fmSend:'إرسال الطلب',
- types:['شقة','فيلا','مكتب','مبنى كامل','محل أو معرض'],
- fmOk:'شكراً لك. هذا نموذج تجريبي؛ بعد ربط النظام ستصلنا الطلبات مباشرة. حالياً، يرجى مراسلتنا عبر واتساب.',
- ctaH:'احجز زيارة مجانية للموقع',ctaP:'يقيس المهندس المساحة ويرسل لك عرض سعر مفصّلاً.',callNow:'اتصل الآن',
- ftP:'دهانات فاخرة وأسقف جبس وتشطيبات ديكورية للمنازل والمكاتب والمباني الكاملة.',ftLinks:'روابط سريعة',rights:'جميع الحقوق محفوظة.',
- reasons:[['badge','فرق ماهرة','فنيو دهان وجبس ذوو خبرة، ومهندس يشرف على كل عمل.'],['palette','مواد فاخرة','دهانات وألواح جبس من أفضل العلامات، تُطبق وفق نظام المصنع ليدوم التشطيب.'],['clock','في الموعد ومواقع نظيفة','مواعيد متفق عليها، أثاث وأرضيات مغطاة، وموقع مرتب في نهاية كل يوم.']],
- about:[['رسالتنا','أعمال دهان وجبس متقنة تضيف قيمة حقيقية للمنزل أو المبنى، بسعر صادق.'],['رؤيتنا','أن نكون الاسم الأول لعقود الدهانات والديكور الفاخرة في المنطقة.'],['قصتنا','أسسها مهندسون من مشاريع إنشائية كبرى، ونمت JS Golden لتصبح فريقاً متكاملاً للدهانات والجبس. (نص تجريبي)']],
- services:[['roller','img/living-warm.jpg','الدهانات الداخلية','جدران وأسقف وأبواب وحلوق للشقق والفلل والمكاتب: ناعمة ومتساوية وتدوم طويلاً.'],['house','img/villa-exterior.jpg','الدهانات الخارجية','طلاءات واجهات مقاومة للعوامل الجوية تحمي المبنى وتحافظ على مظهره.'],['ceiling','img/gypsum-ceiling.jpg','أسقف الجبس','أسقف جبس عصرية مع كرانيش وإضاءة مخفية وخطوط LED.'],['wall','img/bedroom-decor.jpg','جدران وديكورات الجبس','قواطع، جدران تلفاز، نيشات وتصاميم جبس خاصة.'],['brush','img/feature-wall.jpg','التشطيبات الديكورية','جدران مميزة، تكسيات، ستوكو ودهانات بتأثيرات خاصة.'],['building','img/building-exterior.jpg','عقود المباني الكاملة','أعمال دهانات وجبس داخلية وخارجية متكاملة للمباني بالكامل.']]
-}};
-
-let L='en',cat='all',ti=0,pi=1;
-const catKeys=['all','in','ex','gy','of'];
+/* content = defaults merged with what the admin saved */
+const isObj=v=>v&&typeof v==='object'&&!Array.isArray(v);
+const merge=(a,b)=>{if(!isObj(b))return b===undefined?a:b;const o={...a};for(const k in b)o[k]=isObj(a?.[k])&&isObj(b[k])?merge(a[k],b[k]):b[k];return o;};
+let C=JSON.parse(JSON.stringify(window.SITE_DEFAULTS));
+let L=C.settings.defaultLang==='ar'?'ar':'en',cat='all',ti=0,pi=1;
 const nav=$('#nav'),menu=$('#menu'),track=$('#track'),fl=$('#filters');
+const tx=k=>C.text[L]?.[k]??C.text.en?.[k]??'';
+const lt=(o,f)=>(o?.[L]&&(f?o[L][f]:o[L]))??(f?o?.en?.[f]:o?.en)??'';
 const opts=a=>a.map(x=>`<option>${esc(x)}</option>`).join('');
 
-function drawP(){track.innerHTML=T[L].projects.filter(p=>cat==='all'||p[0]===cat).map(([,img,c,t,loc])=>`<div class="proj"><img src="${img}" alt="${esc(t)}"><div class="cap"><small>${esc(c)}</small><b>${esc(t)}</b><span>${esc(loc)}</span></div></div>`).join('');track.scrollTo({left:0});}
-function showT(i){const r=T[L].reviews;ti=(i+r.length)%r.length;const [img,q,n,w]=r[ti];$('#tImg').src=img;$('#tQ').textContent=q;$('#tN').textContent=n;$('#tR').textContent=w;$('#tA').textContent=n.trim().charAt(0);}
-function drawPal(){const d=T[L],[name,desc,img,sw]=d.pals[pi];
- $('#palTabs').innerHTML=d.pals.map((p,i)=>`<button data-i="${i}" class="${i===pi?'on':''}">${esc(p[0])}</button>`).join('');
- $('#pal').innerHTML=`<img src="${img}" alt="${esc(name)}"><div><h3>${esc(name)}</h3><p class="lead">${esc(desc)}</p><div class="sw">${sw.map(([c,n])=>`<div style="background:${c};color:${parseInt(c.slice(1,3),16)<130?'#fff':'#111'}">${esc(n)}</div>`).join('')}</div><a class="btn" href="#contact">${esc(d.palCta)} <span class="arw">→</span></a></div>`;}
-function calc(){const d=T[L],r=d.rates[$('#eSvc').selectedIndex]||d.rates[0],a=Math.max(0,+$('#eArea').value||0);
- $('#eOut').textContent=a?`SAR ${(a*r[1]).toLocaleString('en-US')} – ${(a*r[2]).toLocaleString('en-US')}`:'—';
- $('#eRate').textContent=`SAR ${r[1]}–${r[2]} / m²`;}
+function drawP(){const P=C.lists.projects||[],cats=C.lists.cats||[];track.innerHTML=P.filter(p=>cat==='all'||p.cat===cat).map(p=>{const c=cats.find(x=>x.key===p.cat);return `<div class="proj"><img src="${esc(safeUrl(p.img))}" alt="${esc(lt(p,'t'))}"><div class="cap"><small>${esc(c?lt(c):'')}</small><b>${esc(lt(p,'t'))}</b><span>${esc(lt(p,'loc'))}</span></div></div>`}).join('');track.scrollTo({left:0});}
+function showT(i){const r=C.lists.reviews||[];if(!r.length)return;ti=(i+r.length)%r.length;const v=r[ti];$('#tImg').src=safeUrl(v.img);$('#tQ').textContent=lt(v,'q');$('#tN').textContent=lt(v,'n');$('#tR').textContent=lt(v,'r');$('#tA').textContent=String(lt(v,'n')).trim().charAt(0);}
+function drawPal(){const P=C.lists.pals||[];if(!P.length)return;pi=Math.min(pi,P.length-1);const v=P[pi];
+ $('#palTabs').innerHTML=P.map((p,i)=>`<button data-i="${i}" class="${i===pi?'on':''}">${esc(lt(p,'t'))}</button>`).join('');
+ $('#pal').innerHTML=`<img src="${esc(safeUrl(v.img))}" alt="${esc(lt(v,'t'))}"><div><h3>${esc(lt(v,'t'))}</h3><p class="lead">${esc(lt(v,'p'))}</p><div class="sw">${(v.colors||[]).map(c=>{const hex=/^#[0-9a-f]{6}$/i.test(c.hex)?c.hex:'#cccccc';return `<div style="background:${hex};color:${parseInt(hex.slice(1,3),16)<130?'#fff':'#111'}">${esc(lt(c))}</div>`}).join('')}</div><a class="btn" href="#contact">${esc(tx('palCta'))} <span class="arw">→</span></a></div>`;}
+function calc(){const R=C.lists.rates||[];const r=R[$('#eSvc').selectedIndex]||R[0];if(!r)return;const a=Math.max(0,+$('#eArea').value||0),cur=C.settings.currency||'SAR';
+ $('#eOut').textContent=a?`${cur} ${(a*r.min).toLocaleString('en-US')} – ${(a*r.max).toLocaleString('en-US')}`:'—';
+ $('#eRate').textContent=`${cur} ${r.min}–${r.max} / m²`;}
 
 function render(){
- const d=T[L],es=$('#eSvc').selectedIndex;
+ const S=C.settings,es=$('#eSvc').selectedIndex;
  document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';
- document.querySelectorAll('[data-t]').forEach(el=>{const v=d[el.dataset.t];if(v==null)return;if(el.hasAttribute('data-html'))el.innerHTML=v;else el.textContent=v;});
- const tk=d.ticker.map(t=>`<span>${esc(t)}</span>`).join('');$('#ticker').innerHTML=tk+tk;
- $('#reasons').innerHTML=d.reasons.map(([k,t,p],i)=>`<div class="card reason"><span class="n">0${i+1}</span><div class="ic">${svg(k)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`).join('');
- $('#aboutAcc').innerHTML=d.about.map(([t,p],i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(t)}</button><div class="p">${esc(p)}</div></div>`).join('');
- $('#svcGrid').innerHTML=d.services.map(([k,img,t,p])=>`<div class="card svc"><div class="ph"><img src="${img}" alt="${esc(t)}"></div><div class="in"><div class="ic">${svg(k)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p><a class="more" href="#contact">${esc(d.details)} <span class="arw">→</span></a></div></div>`).join('');
- $('#ftSvc').innerHTML=d.services.map(s=>`<li><a href="#services">${esc(s[2])}</a></li>`).join('');
- $('#s').innerHTML=opts(d.services.map(s=>s[2]));$('#pt').innerHTML=opts(d.types);
- $('#kChecks').innerHTML=d.kChecks.map(t=>`<li>${esc(t)}</li>`).join('');
- $('#ctypes').innerHTML=d.ctypes.map(([t,s])=>`<div>${esc(t)}<small>${esc(s)}</small></div>`).join('');
- fl.innerHTML=d.cats.map((t,i)=>`<button data-c="${catKeys[i]}" class="${catKeys[i]===cat?'on':''}">${esc(t)}</button>`).join('');
- $('#steps').innerHTML=d.steps.map(([k,t,p],i)=>`<div class="step"><div class="top2"><div class="ic">${svg(k)}</div><em class="num">0${i+1}</em></div><b>${esc(t)}</b><p>${esc(p)}</p></div>`).join('');
- $('#faqList').innerHTML=d.faqs.map(([q,a],i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(q)}</button><div class="p">${esc(a)}</div></div>`).join('');
- $('#eSvc').innerHTML=opts(d.rates.map(r=>r[0]));$('#eSvc').selectedIndex=Math.max(0,es);
- document.querySelectorAll('.lang button').forEach(b=>{const on=b.dataset.lang===L;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+ document.title=tx('seoTitle')||S.companyName;
+ const md=document.querySelector('meta[name=description]');if(md)md.setAttribute('content',tx('seoDesc'));
+ $$('[data-t]').forEach(el=>{const v=tx(el.dataset.t);if(v!=='')el.innerHTML=fmt(v);});
+ $$('[data-sec]').forEach(el=>{el.style.display=C.sections[el.dataset.sec]===false?'none':'';});
+ $$('[data-img]').forEach(el=>{const u=C.images[el.dataset.img];if(u)el.src=safeUrl(u);});
+ $$('[data-s="phone"]').forEach(el=>el.textContent=S.phone);
+ $$('[data-s="email"]').forEach(el=>{const [u,d]=String(S.email).split('@');el.innerHTML=esc(u)+(d?'<wbr>@'+esc(d):'');});
+ $$('[data-wa]').forEach(el=>el.href='https://wa.me/'+String(S.whatsapp).replace(/\D/g,''));
+ $$('[data-tel]').forEach(el=>el.href='tel:'+String(S.phone).replace(/[^\d+]/g,''));
+ $$('[data-map]').forEach(el=>el.href=safeUrl(S.mapUrl));
+ $$('[data-soc]').forEach(el=>{const u=S.social?.[el.dataset.soc];el.style.display=u?'':'none';if(u)el.href=safeUrl(u);});
+ const Ls=C.lists;
+ const tk=(Ls.ticker||[]).map(t=>`<span>${esc(lt(t))}</span>`).join('');$('#ticker').innerHTML=tk+tk;
+ $('#reasons').innerHTML=(Ls.reasons||[]).map((r,i)=>`<div class="card reason"><span class="n">0${i+1}</span><div class="ic">${svg(r.icon)}</div><h3>${esc(lt(r,'t'))}</h3><p>${esc(lt(r,'p'))}</p></div>`).join('');
+ $('#aboutAcc').innerHTML=(Ls.about||[]).map((r,i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(lt(r,'t'))}</button><div class="p">${esc(lt(r,'p'))}</div></div>`).join('');
+ $('#svcGrid').innerHTML=(Ls.services||[]).map(r=>`<div class="card svc"><div class="ph"><img src="${esc(safeUrl(r.img))}" alt="${esc(lt(r,'t'))}"></div><div class="in"><div class="ic">${svg(r.icon)}</div><h3>${esc(lt(r,'t'))}</h3><p>${esc(lt(r,'p'))}</p><a class="more" href="#contact">${esc(tx('details'))} <span class="arw">→</span></a></div></div>`).join('');
+ $('#ftSvc').innerHTML=(Ls.services||[]).map(r=>`<li><a href="#services">${esc(lt(r,'t'))}</a></li>`).join('');
+ $('#s').innerHTML=opts((Ls.services||[]).map(r=>lt(r,'t')));$('#pt').innerHTML=opts((Ls.types||[]).map(r=>lt(r)));
+ $('#kChecks').innerHTML=(Ls.kChecks||[]).map(t=>`<li>${esc(lt(t))}</li>`).join('');
+ $('#ctypes').innerHTML=(Ls.ctypes||[]).map(r=>`<div>${esc(lt(r,'t'))}<small>${esc(lt(r,'s'))}</small></div>`).join('');
+ fl.innerHTML=[{key:'all',label:tx('allLabel')},...(Ls.cats||[]).map(c=>({key:c.key,label:lt(c)}))].map(c=>`<button data-c="${esc(c.key)}" class="${c.key===cat?'on':''}">${esc(c.label)}</button>`).join('');
+ $('#counters').innerHTML=(Ls.counters||[]).map(c=>`<div><b class="num">${esc(c.value)}<i>${esc(c.suffix)}</i></b><span>${esc(lt(c))}</span></div>`).join('')+`<p style="grid-column:1/-1;margin:0">${tx('demoNum')?`<span class="demo">${esc(tx('demoNum'))}</span>`:''}</p>`;
+ $('#steps').innerHTML=(Ls.steps||[]).map((r,i)=>`<div class="step"><div class="top2"><div class="ic">${svg(r.icon)}</div><em class="num">0${i+1}</em></div><b>${esc(lt(r,'t'))}</b><p>${esc(lt(r,'p'))}</p></div>`).join('');
+ $('#faqList').innerHTML=(Ls.faqs||[]).map((r,i)=>`<div class="acc${i?'':' open'}"><button aria-expanded="${!i}">${esc(lt(r,'q'))}</button><div class="p">${esc(lt(r,'a'))}</div></div>`).join('');
+ $('#eSvc').innerHTML=opts((Ls.rates||[]).map(r=>lt(r)));$('#eSvc').selectedIndex=Math.max(0,Math.min(es,(Ls.rates||[]).length-1));
+ $$('.demo').forEach(el=>{if(!el.textContent.trim())el.style.display='none';});
+ $$('.lang button').forEach(b=>{const on=b.dataset.lang===L;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
  drawP();showT(ti);drawPal();calc();
 }
 
@@ -698,8 +612,26 @@ $('#eSvc').addEventListener('change',calc);$('#eArea').addEventListener('input',
 document.addEventListener('click',e=>{const b=e.target.closest('.acc > button');if(!b)return;const a=b.parentElement;const open=!a.classList.contains('open');a.parentElement.querySelectorAll('.acc').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false');});if(open){a.classList.add('open');b.setAttribute('aria-expanded','true');}});
 menu.onclick=()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o);};
 nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a===e.target));}});
-$('#form').addEventListener('submit',e=>{e.preventDefault();$('#ok').style.display='block';});
+
+/* Firebase: live content + contact form leads (only when firebase-config.js is filled in) */
+const FB=window.FIREBASE_CONFIG&&window.FIREBASE_CONFIG.apiKey?window.FIREBASE_CONFIG:null;
+const SDK='https://www.gstatic.com/firebasejs/10.12.2/';
+let fsMod=null,db=null;
+async function fb(){if(!FB)return null;if(db)return db;const [{initializeApp},m]=await Promise.all([import(SDK+'firebase-app.js'),import(SDK+'firebase-firestore.js')]);fsMod=m;db=m.getFirestore(initializeApp(FB));return db;}
+/* the admin panel's "Preview" stores an unsaved draft in this browser only */
+let draft=null;try{if(/[?&]preview\b/.test(location.search)||location.hash==='#preview')draft=JSON.parse(localStorage.getItem('jsg-draft')||'null');}catch(e){}
+if(draft)C=merge(C,draft);
 render();
+if(FB&&!draft){fb().then(d=>fsMod.getDoc(fsMod.doc(d,'site','content'))).then(snap=>{if(snap.exists()){C=merge(JSON.parse(JSON.stringify(window.SITE_DEFAULTS)),snap.data());render();}}).catch(err=>console.warn('Content load failed, showing defaults',err));}
+
+$('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#ok'),btn=e.target.querySelector('button[type=submit]');
+ const lead={name:$('#n').value.trim().slice(0,120),phone:$('#p').value.trim().slice(0,40),service:$('#s').value.slice(0,120),propertyType:$('#pt').value.slice(0,80),area:$('#a').value.trim().slice(0,120),size:$('#z').value.trim().slice(0,20),message:$('#m').value.trim().slice(0,2000),lang:L,status:'new'};
+ if(!FB){ok.textContent=tx('fmOk');ok.style.display='block';return;}
+ btn.disabled=true;
+ try{const d=await fb();await fsMod.addDoc(fsMod.collection(d,'leads'),{...lead,createdAt:fsMod.serverTimestamp()});ok.textContent=tx('fmSent')||'Thank you! We will contact you shortly.';ok.style.display='block';e.target.reset();}
+ catch(err){console.error(err);ok.textContent=tx('fmErr')||'Sorry, sending failed. Please message us on WhatsApp.';ok.style.display='block';}
+ finally{btn.disabled=false;}
+});
 }
 </script>
 </body>

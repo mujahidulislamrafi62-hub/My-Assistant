@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin · JS Golden Company</title>
+<link rel="icon" href="../brand/mark-color.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Cairo:wght@400;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#141218;--body:#3a3843;--muted:#6b6676;--line:#e9e2f1;--bg:#f6f3fa;--card:#fff;--purple:#6400B7;--magenta:#F214E3;--deep:#170427;--yellow:#FFDA00;--red:#ED1C24;--ok:#13804a;
+ --grad:linear-gradient(90deg,#6400B7,#F214E3);--r:12px;--f:"Inter",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--body);font:400 15px/1.55 var(--f)}
+h1,h2,h3{font-family:"Archivo",var(--f);color:var(--ink);margin:0;letter-spacing:-.01em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:9px 18px;border-radius:999px;border:0;cursor:pointer;font-weight:600;background:var(--grad);color:#fff;white-space:nowrap}
+.btn:disabled{opacity:.5;cursor:default}
+.btn.sec{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.btn.sec:hover{box-shadow:inset 0 0 0 1px var(--purple);color:var(--purple)}
+.btn.dangr{background:#fff;color:var(--red);box-shadow:inset 0 0 0 1px #f6c4c6}
+.btn.sm{min-height:32px;padding:5px 12px;font-size:13px}
+.icon-btn{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;color:var(--muted)}
+.icon-btn:hover{color:var(--purple);border-color:var(--purple)}
+.icon-btn.del:hover{color:var(--red);border-color:var(--red)}
+.icon-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* login */
+#login{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(90% 70% at 10% 0%,#efe0ff 0%,var(--bg) 60%)}
+.login-card{width:min(420px,100%);background:#fff;border-radius:20px;padding:36px;box-shadow:0 30px 70px rgba(23,4,39,.12)}
+.login-card img{height:64px;margin-bottom:18px}
+.login-card h1{font-size:26px;margin-bottom:6px}
+.login-card p{color:var(--muted);margin:0 0 22px}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin:0 0 6px}
+input[type=text],input[type=email],input[type=password],input[type=url],input[type=number],input[type=tel],select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:15px}
+textarea{resize:vertical;min-height:72px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(100,0,183,.12)}
+[dir=rtl]{font-family:Cairo,var(--f)}
+.err{color:var(--red);font-size:14px;min-height:20px;margin:10px 0 0}
+.note{font-size:13px;color:var(--muted)}
+
+/* app shell */
+#app{display:none;min-height:100vh;grid-template-columns:260px minmax(0,1fr)}
+#app.on{display:grid}
+aside{background:var(--deep);color:#d9cde6;position:sticky;top:0;height:100vh;overflow:auto;padding:20px 14px;display:flex;flex-direction:column;gap:4px}
+aside .brand{display:flex;align-items:center;gap:10px;padding:4px 8px 18px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:10px}
+aside .brand img{height:38px}
+aside .brand b{font:800 17px "Archivo";color:#fff;display:block;line-height:1.1}
+aside .brand span{font-size:12px;color:#b8a8c8}
+aside .navgrp{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8f7ea3;padding:14px 10px 6px}
+aside button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;border-radius:10px;font-size:14px;font-weight:500;color:#e3d8ee}
+aside button:hover{background:rgba(255,255,255,.06)}
+aside button.on{background:var(--grad);color:#fff}
+aside button .cnt{background:var(--yellow);color:var(--ink);font-size:11px;font-weight:700;border-radius:20px;padding:1px 8px}
+aside .foot{margin-top:auto;padding:14px 8px 0;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#a897ba;display:grid;gap:8px}
+aside .foot button{padding:6px 0;color:#fff;font-weight:600}
+@media(max-width:860px){#app.on{grid-template-columns:1fr}aside{position:static;height:auto;flex-direction:row;flex-wrap:wrap;gap:6px}aside .brand,aside .navgrp,aside .foot{display:none}}
+
+main{padding:0 0 80px}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(246,243,250,.92);backdrop-filter:blur(8px);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 28px;border-bottom:1px solid var(--line)}
+.topbar h1{font-size:22px}
+.topbar .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.status{font-size:13px;color:var(--muted)}
+.status.dirty{color:#b25b00;font-weight:600}
+.status.okc{color:var(--ok);font-weight:600}
+.banner{margin:18px 28px 0;padding:12px 16px;border-radius:12px;background:#fff7d1;border:1px solid #f1d867;color:#5c4b00;font-size:14px}
+.content{padding:22px 28px;display:grid;gap:18px;max-width:1100px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.panel>h2{font-size:17px;margin-bottom:4px}
+.panel>.note{margin-bottom:16px}
+.fields{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:720px){.row2,.row3{grid-template-columns:1fr}}
+.i18n{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:720px){.i18n{grid-template-columns:1fr}}
+.lng{display:inline-block;font-size:10px;font-weight:700;color:#fff;background:var(--purple);border-radius:4px;padding:1px 5px;margin-inline-start:6px;vertical-align:1px}
+.lng.ar{background:#b00fb0}
+.key{font-weight:500;color:var(--muted);font-size:11px;margin-inline-start:6px}
+.hint{font-size:12px;color:var(--muted);margin-top:4px}
+
+/* image field */
+.imgf{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:start}
+.imgf .th{width:120px;height:84px;border-radius:10px;background:#eee center/cover;border:1px solid var(--line)}
+.imgf .ctl{display:grid;gap:8px}
+.imgf .ctl div{display:flex;gap:8px;flex-wrap:wrap}
+
+/* lists */
+.items{display:grid;gap:12px}
+.item{border:1px solid var(--line);border-radius:14px;background:#fcfaff}
+.item>header{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.item>header b{flex:1;font-size:14px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item>header .n{width:26px;height:26px;border-radius:8px;background:var(--grad);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center;flex:none}
+.item>.body{padding:14px;display:grid;gap:12px}
+.item.closed>.body{display:none}
+.add{justify-self:start}
+.colors .item>.body{grid-template-columns:110px minmax(0,1fr)}
+
+/* icon picker */
+.icons{display:flex;flex-wrap:wrap;gap:6px}
+.icons button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center}
+.icons button svg{width:20px;height:20px;stroke:var(--purple);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.icons button.on{background:var(--grad);border-color:transparent}
+.icons button.on svg{stroke:#fff}
+
+/* toggles */
+.toggles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:500}
+.sw{position:relative;width:42px;height:24px;flex:none}
+.sw input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.sw span{position:absolute;inset:0;border-radius:20px;background:#d8d0e1;transition:background .2s;pointer-events:none}
+.sw span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw input:checked+span{background:var(--purple)}
+.sw input:checked+span::after{transform:translateX(18px)}
+.sw input:focus-visible+span{outline:3px solid var(--magenta)}
+
+/* leads */
+.leads-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.leads-tools select{width:auto}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 16px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.lead+.lead{margin-top:10px}
+.lead h3{font-size:16px}
+.lead .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:4px}
+.lead .msg{grid-column:1/-1;font-size:14px;background:var(--bg);border-radius:10px;padding:10px 12px;white-space:pre-wrap}
+.lead .acts{display:flex;flex-wrap:wrap;gap:6px;align-items:start;justify-content:flex-end}
+.pill{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:2px 9px;text-transform:uppercase;letter-spacing:.04em}
+.pill.new{background:#ffe9ea;color:var(--red)}.pill.contacted{background:#fff6cc;color:#7a6200}.pill.done{background:#e3f6ea;color:var(--ok)}
+.empty{text-align:center;color:var(--muted);padding:40px 10px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:99;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<section id="login" hidden>
+  <form class="login-card" id="loginForm">
+    <img src="../brand/logo-color.svg" alt="JS Golden Company">
+    <h1>Admin login</h1>
+    <p>Sign in to edit the website.</p>
+    <label for="em">Email</label>
+    <input id="em" type="email" autocomplete="username" required>
+    <div style="height:12px"></div>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <div style="height:18px"></div>
+    <button class="btn" style="width:100%" type="submit" id="loginBtn">Sign in</button>
+    <p class="err" id="loginErr"></p>
+    <button type="button" class="btn sec sm" id="resetBtn">Forgot password?</button>
+  </form>
+</section>
+
+<div id="app">
+  <aside id="side">
+    <div class="brand"><img src="../brand/mark-white.svg" alt=""><div><b>GOLDEN</b><span>Website admin</span></div></div>
+    <div id="navList"></div>
+    <div class="foot">
+      <span id="who"></span>
+      <button id="logout" type="button">Sign out</button>
+    </div>
+  </aside>
+  <main>
+    <div class="topbar">
+      <h1 id="pageTitle">Dashboard</h1>
+      <div class="acts">
+        <span class="status" id="status">All changes saved</span>
+        <button class="btn sec" id="previewBtn" type="button">Preview</button>
+        <button class="btn sec" id="viewBtn" type="button">View live site</button>
+        <button class="btn" id="saveBtn" type="button" disabled>Save &amp; publish</button>
+      </div>
+    </div>
+    <div id="banner"></div>
+    <div class="content" id="view"></div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.SITE_BASE = "../";</script>
+<script src="../icons.js"></script>
+<script src="../content.js"></script>
+<script src="../firebase-config.js"></script>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
